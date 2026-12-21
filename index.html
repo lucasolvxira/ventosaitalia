@@ -175,7 +175,7 @@ h1 span{color:var(--teal)}
 
 /* garanzia */
 .guar{max-width:700px;margin:0 auto;text-align:center}
-.seal{width:156px;height:156px;margin:0 auto 14px}
+.seal{width:176px;height:176px;margin:0 auto 14px;display:block}
 .guar p{margin:12px auto 0;color:var(--muted);max-width:580px}
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px;list-style:none}
 .trust li{font-size:.82rem;font-weight:700;color:var(--petrol-2);background:var(--soft);border:1px solid #d7e7ec;border-radius:999px;padding:6px 12px}
@@ -349,30 +349,8 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
   </div>
 </section>
 
-<!-- 6. MECCANISMO 3 PASSI -->
-<section class="soft">
-  <div class="wrap">
-    <h2>Trova la scheda che cerchi <em>in 3 semplici passaggi</em></h2>
-    <div class="how">
-      <div class="pass">
-        <button class="shot" type="button" data-full="./assets/scheda-12.webp" aria-label="Ingrandisci: mappa del corpo e regioni"><img src="./assets/scheda-12.webp" alt="Scheda mappa del corpo con le regioni e le schede corrispondenti" width="1000" height="1414" loading="lazy" decoding="async"></button>
-        <div><p class="n"><svg viewBox="0 0 32 32" fill="none" stroke="#0e7490" stroke-width="2.4" stroke-linecap="round"><circle cx="14" cy="14" r="9"/><path d="m21 21 7 7"/></svg><b>01</b> CERCA</p><p>Individua il disturbo o la regione del corpo attraverso l'indice organizzato.</p></div>
-      </div>
-      <div class="pass">
-        <button class="shot" type="button" data-full="./assets/scheda-04.webp" aria-label="Ingrandisci: scheda cervicalgia"><img src="./assets/scheda-04.webp" alt="Scheda 04: cervicalgia" width="1000" height="1414" loading="lazy" decoding="async"></button>
-        <div><p class="n"><svg viewBox="0 0 32 32" fill="none" stroke="#0e7490" stroke-width="2.4" stroke-linejoin="round"><path d="M7 4h12l6 6v18H7Z"/><path d="M19 4v6h6M11 17h10M11 22h7" stroke-linecap="round"/></svg><b>02</b> APRI</p><p>Seleziona la scheda visiva corrispondente.</p></div>
-      </div>
-      <div class="pass">
-        <button class="shot" type="button" data-full="./assets/uso-01.webp" aria-label="Ingrandisci: consultazione sul telefono"><img src="./assets/uso-01.webp" alt="Una professionista consulta una scheda sul telefono accanto al lettino" width="900" height="1125" loading="lazy" decoding="async"></button>
-        <div><p class="n"><svg viewBox="0 0 32 32" fill="none" stroke="#0e7490" stroke-width="2.4" stroke-linecap="round"><path d="M2 16s5-9 14-9 14 9 14 9-5 9-14 9S2 16 2 16Z"/><circle cx="16" cy="16" r="4" fill="#ffc94d"/></svg><b>03</b> CONSULTA</p><p>Visualizza le informazioni, la posizione delle coppette, la sequenza, la tecnica e le precauzioni.</p></div>
-      </div>
-    </div>
-    <p class="answer">Meno tempo a cercare informazioni. Più tempo da dedicare al tuo lavoro.</p>
-  </div>
-</section>
-
 <!-- 7. USO REALE -->
-<section id="uso">
+<section class="soft" id="uso">
   <div class="wrap">
     <h2>Nel tuo lavoro, <em>ogni giorno</em></h2>
     <p class="lead">In studio, in palestra o a domicilio: porta l'Atlante sempre con te e consultalo nel formato che preferisci.</p>
@@ -388,7 +366,7 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
 </section>
 
 <!-- 8. CATEGORIE -->
-<section class="soft" id="categorie">
+<section id="categorie">
   <div class="wrap">
     <h2>Un atlante organizzato per <em>disturbi e regioni del corpo</em></h2>
     <p class="lead">Trova il materiale relativo alle condizioni e alle situazioni che incontri nella tua attività professionale.</p>
@@ -408,7 +386,7 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
 </section>
 
 <!-- 9. STRUTTURA DELLE SCHEDE -->
-<section>
+<section class="soft">
   <div class="wrap">
     <h2>Tutte le schede seguono <em>la stessa struttura</em></h2>
     <p class="lead">Impari a consultare una scheda e ritrovi le informazioni nello stesso ordine in tutto l'Atlante.</p>
@@ -540,7 +518,7 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
 <section>
   <div class="wrap">
     <div class="guar">
-      <svg class="seal" viewBox="0 0 160 160" role="img" aria-label="Garanzia 14 giorni"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd76e"/><stop offset="1" stop-color="#c8921f"/></linearGradient><path id="arc" d="M80 80m-52 0a52 52 0 1 1 104 0"/></defs><circle cx="80" cy="80" r="76" fill="url(#gg)"/><circle cx="80" cy="80" r="66" fill="#0b3b4f"/><circle cx="80" cy="80" r="60" fill="none" stroke="#ffc94d" stroke-width="1.5" stroke-dasharray="3 4"/><text font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="12" fill="#ffc94d" letter-spacing="3"><textPath href="#arc" startOffset="50%" text-anchor="middle">GARANZIA</textPath></text><text x="80" y="96" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="46" fill="#fff">14</text><text x="80" y="118" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="13" fill="#ffc94d" letter-spacing="2">GIORNI</text></svg>
+      <img class="seal" src="./assets/selo-garanzia.webp" width="800" height="800" alt="Garanzia 14 giorni: soddisfatti o rimborsati" loading="lazy" decoding="async">
       <h2>Acquista in tranquillità: <em>garanzia di 14 giorni</em></h2>
       <p>Hai 14 giorni dall'acquisto per valutare il materiale. Se l'Atlante non soddisfa le tue aspettative, scrivici entro questo periodo e ti rimborsiamo.</p>
       <ul class="trust"><li>Pagamento sicuro</li><li>Prodotto digitale</li><li>Accesso immediato</li></ul>
