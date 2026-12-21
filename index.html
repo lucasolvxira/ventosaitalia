@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<!-- Rastreamento (Utmify/pixel): o Lucas cola aqui o script dele quando for publicar. Nao inventar ID. -->
+<script src="https://dados.dashteste.site/t.js" async></script>
 <title>Atlante Visivo della Coppettazione: 100 schede visive di consultazione</title>
 <meta name="description" content="100 schede visive di coppettazione organizzate per disturbi e regioni del corpo: posizione delle coppette, sequenza, tecnica, tempi e precauzioni. PDF A4 stampabile, download immediato.">
 <link rel="preload" as="image" href="./assets/mockup-principale.webp?v=3" fetchpriority="high">
@@ -474,7 +474,7 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
     <div class="plans">
       <div class="plan" id="piano-base">
         <h3>Pacchetto Base</h3>
-        <p class="price">7 €</p>
+        <p class="price">17 €</p>
         <p class="once">Pagamento unico · Nessun abbonamento</p>
         <ul class="list">
           <li>100 schede visive di coppettazione.</li>
@@ -485,14 +485,14 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
           <li>Nessun abbonamento.</li>
           <li class="off">I 6 bonus non sono inclusi</li>
         </ul>
-        <a class="btn lite" href="#preco" id="btn-base" data-checkout="basic">Scegli il Base — 7&nbsp;€</a>
+        <a class="btn lite" href="#preco" id="btn-base" data-checkout="basic">Scegli il Base — 17&nbsp;€</a>
         <p class="secure">Pagamento sicuro · Garanzia di 14 giorni</p>
       </div>
       <div class="plan best" id="plano">
         <span class="tag">MIGLIOR RAPPORTO QUALITÀ-PREZZO</span>
         <h3>Pacchetto Completo</h3>
         <img class="pimg" src="./assets/mockup-pack.webp?v=2" width="1100" height="1100" alt="L'Atlante con i sei bonus professionali" loading="lazy" decoding="async">
-        <p class="price">17 €</p>
+        <p class="price">27 €</p>
         <p class="once">Pagamento unico · Nessun abbonamento</p>
         <ul class="list">
           <li><b>Tutto il contenuto del Pacchetto Base.</b></li>
@@ -506,7 +506,7 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
           <li>Pagamento unico.</li>
           <li>Nessun abbonamento.</li>
         </ul>
-        <a class="btn go" href="#preco" data-checkout="complete">Voglio il Completo — 17&nbsp;€</a>
+        <a class="btn go" href="#preco" data-checkout="complete">Voglio il Completo — 27&nbsp;€</a>
         <p class="secure">Pagamento sicuro · Garanzia di 14 giorni</p>
       </div>
     </div>
@@ -555,7 +555,7 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
       <details><summary>Posso stampare le schede?</summary><p>Sì. Le schede sono in formato A4, pronte da stampare con una normale stampante. I poster del Bonus 6 sono in formato A3.</p></details>
       <details><summary>Devo pagare un abbonamento?</summary><p>No. È un pagamento unico: nessun abbonamento e nessun costo ricorrente. I file restano tuoi.</p></details>
       <details><summary>Cosa contengono i bonus?</summary><p>Kit accoglienza e monitoraggio del cliente con modello di consenso da adattare, 20 carte tascabili di coppettazione, guida illustrata alle tecniche di coppettazione, manuale di sicurezza e checklist della seduta, kit informativo da consegnare al cliente e kit di tre poster anatomici A3. Sono inclusi solo nel Pacchetto Completo.</p></details>
-      <details><summary>Che differenza c'è tra il Pacchetto Base e il Pacchetto Completo?</summary><p>Il Base (7 €) contiene le 100 schede visive dell'Atlante. Il Completo (17 €) contiene le stesse 100 schede più i 6 bonus professionali. In entrambi i casi il pagamento è unico.</p></details>
+      <details><summary>Che differenza c'è tra il Pacchetto Base e il Pacchetto Completo?</summary><p>Il Base (17 €) contiene le 100 schede visive dell'Atlante. Il Completo (27 €) contiene le stesse 100 schede più i 6 bonus professionali. In entrambi i casi il pagamento è unico.</p></details>
       <details><summary>Posso trovare queste informazioni gratis?</summary><p>In parte sì, sparse tra siti, libri e appunti. L'Atlante le riunisce in un'unica struttura ordinata, pensata per essere consultata rapidamente durante il lavoro.</p></details>
       <details><summary>Vale anche per la coppettazione a fuoco?</summary><p>No. L'Atlante tratta la coppettazione secca (con coppette a vuoto) con tecniche fissa, scorrevole e flash. Non insegna la tecnica a fuoco.</p></details>
       <details><summary>Devo essere già esperto?</summary><p>Le schede sono materiale di consultazione per chi già lavora con il corpo o con le coppette, o si sta formando. Non sostituiscono un corso pratico.</p></details>
@@ -586,7 +586,7 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
   </div>
 </footer>
 
-<a class="btn go stk" id="stk" href="#preco" aria-hidden="true" tabindex="-1">Voglio il mio Atlante · da 7 €</a>
+<a class="btn go stk" id="stk" href="#preco" aria-hidden="true" tabindex="-1">Voglio il mio Atlante · da 17 €</a>
 
 <dialog id="zoom" aria-label="Immagine ingrandita">
   <div class="zi"><img alt=""></div>
@@ -599,17 +599,21 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
     <span class="pill" style="margin-top:0">ASPETTA!</span>
     <h3>Passa al Completo a un prezzo speciale</h3>
     <p>Le stesse 100 schede, più i 6 bonus professionali: kit accoglienza e monitoraggio del cliente, 20 carte tascabili, guida illustrata alle tecniche, manuale di sicurezza e checklist, kit informativo per il cliente e kit poster anatomici A3.</p>
-    <p class="big">12,90 €</p>
-    <p><s>17 €</s> · pagamento unico</p>
-    <a class="btn go" href="#preco" data-checkout="downsell">Sì, voglio il Completo a 12,90&nbsp;€</a>
-    <a class="btn alt" href="#preco" data-checkout="basic">No grazie, continuo con il Base a 7 €</a>
+    <p class="big">22,90 €</p>
+    <p><s>27 €</s> · pagamento unico</p>
+    <a class="btn go" href="#preco" data-checkout="downsell">Sì, voglio il Completo a 22,90&nbsp;€</a>
+    <a class="btn alt" href="#preco" data-checkout="basic">No grazie, continuo con il Base a 17 €</a>
   </div>
 </dialog>
 
 <script>
 // Links da Hotmart (o Lucas cola aqui). Enquanto vazios, os botoes levam ao preco.
-// basic = Basico 7 EUR; complete = Completo 17 EUR; downsell = Completo 12,90 EUR (pop-up ao clicar no Basico).
-const CHECKOUT = { basic: "", complete: "", downsell: "" };
+// basic = Basico 17 EUR; complete = Completo 27 EUR; downsell = Completo 22,90 EUR (pop-up ao clicar no Basico).
+const CHECKOUT = {
+  basic: "https://pay.hotmart.com/H109106961F?off=t3ejjdvk&checkoutMode=10",
+  complete: "https://pay.hotmart.com/H109106961F?off=eejxxjm6&checkoutMode=10",
+  downsell: "https://pay.hotmart.com/H109106961F?off=26k97frg&checkoutMode=10"
+};
 
 // Barra superior: data de hoje no fuso de Roma (DD/MM/YYYY), atualiza sozinha a meia-noite italiana.
 (function(){
