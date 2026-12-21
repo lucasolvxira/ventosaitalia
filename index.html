@@ -36,7 +36,7 @@ h1{font-size:clamp(1.55rem,5.4vw,2.75rem);text-transform:uppercase;margin:8px au
 h1 span{color:var(--teal)}
 .sub{max-width:720px;margin:10px auto 0;font-size:clamp(1rem,2.4vw,1.15rem);font-weight:600;text-wrap:balance}
 .sub2{max-width:620px;margin:6px auto 0;color:var(--muted)}
-.hero-img{width:min(760px,100%);height:auto;margin:14px auto 0;aspect-ratio:1400/1064}
+.hero-img{width:min(640px,100%);height:auto;margin:14px auto 0;aspect-ratio:1/1}
 .ticks{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;margin-top:14px;font-size:.84rem;font-weight:600;color:var(--muted);list-style:none}
 .ticks li::before{content:"✓ ";color:var(--cta);font-weight:800}
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:760px;margin:18px auto 0}
@@ -110,7 +110,7 @@ h1 span{color:var(--teal)}
 .plan.best{border-color:var(--sun);box-shadow:0 0 0 5px rgba(255,201,77,.22),0 18px 46px rgba(0,0,0,.34)}
 .tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--sun);color:var(--ink);letter-spacing:.08em;box-shadow:0 4px 12px rgba(0,0,0,.2);border-radius:999px;padding:6px 16px;font-size:.74rem;font-weight:800;white-space:nowrap}
 .plan h3{text-align:center;text-transform:uppercase;letter-spacing:.06em;font-size:1.05rem}
-.plan .pimg{width:100%;margin:14px auto 0;border-radius:14px;aspect-ratio:800/647}
+.plan .pimg{width:100%;height:auto;margin:14px auto 0;border-radius:14px;aspect-ratio:1/1}
 .price{text-align:center;font-size:3.2rem;font-weight:800;line-height:1;margin-top:18px}
 .once{text-align:center;font-size:.8rem;color:var(--muted);margin-top:6px}
 .plan .btn{width:100%;margin-top:18px}
@@ -168,6 +168,17 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
   .fit{grid-template-columns:1fr 1fr}
   .plans{grid-template-columns:1fr 1fr;align-items:start}
 }
+@media(max-width:759px){
+  .plans .plan.best{order:-1}
+  .plan.best .pimg{width:calc(100% + 16px);max-width:none;margin-left:-8px;margin-right:-8px}
+  footer{padding-bottom:84px}
+}
+.stk{display:none}
+@media(max-width:759px){
+  a.btn.go.stk{display:block;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:20;margin:0;width:auto;max-width:none;padding:14px 18px;transform:translateY(140%);transition:transform .25s ease;box-shadow:0 5px 0 var(--cta-d),0 10px 26px rgba(0,0,0,.35);animation:none;overflow:visible}
+  a.btn.go.stk::after{display:none}
+  a.btn.go.stk.on{transform:none}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
@@ -183,7 +194,7 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
     <h1>100 schede per disturbo: <span>dove mettere ogni coppetta</span>, in che ordine e per quanto tempo</h1>
     <p class="sub">Lombalgia, trapezio, cervicale, anca, gambe e altri disturbi. Una scheda per ogni disturbo, con sequenza, tecnica, tempi e attenzioni.</p>
     <p class="sub2">Da aprire sul telefono accanto al lettino o da stampare in A4.</p>
-    <img class="hero-img" src="./assets/mockup-principale.webp" width="900" height="684" alt="L'Atlante Visivo della Coppettazione: schede di esempio e bonus" fetchpriority="high">
+    <img class="hero-img" src="./assets/mockup-principale.webp" width="1400" height="1400" alt="L'Atlante Visivo della Coppettazione: schede di esempio e bonus" fetchpriority="high">
     <div class="nums">
       <div><b>100</b><span>schede per disturbo</span></div>
       <div><b>6</b><span>bonus inclusi</span></div>
@@ -345,7 +356,7 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
       <div class="plan best" id="plano">
         <span class="tag">IL PIÙ SCELTO</span>
         <h3>Pacchetto Completo</h3>
-        <img class="pimg" src="./assets/mockup-pack.webp" width="800" height="647" alt="L'Atlante con i sei bonus" loading="lazy">
+        <img class="pimg" src="./assets/mockup-pack.webp" width="1100" height="1100" alt="L'Atlante con i sei bonus" loading="lazy">
         <p class="price">17 €</p>
         <p class="once">Pagamento unico · Nessun abbonamento</p>
         <ul class="list">
@@ -415,6 +426,8 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
   </div>
 </footer>
 
+<a class="btn go stk" id="stk" href="#preco" aria-hidden="true" tabindex="-1">Voglio l'Atlante · da 7 €</a>
+
 <dialog id="zoom"><img alt=""><button type="button">Chiudi</button></dialog>
 
 <dialog id="upsell">
@@ -433,6 +446,16 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
 // Links da Hotmart (o Lucas cola aqui). Enquanto vazios, os botoes levam ao preco.
 // basic = Basico 7 EUR; complete = Completo 17 EUR; downsell = Completo 12,90 EUR (pop-up ao clicar no Basico).
 const CHECKOUT = { basic: "", complete: "", downsell: "" };
+// Botao fixo no celular: aparece depois do topo e some quando os planos estao na tela.
+(function(){
+  const stk = document.getElementById("stk"), alvo = document.getElementById("preco");
+  if (!stk || !alvo) return;
+  let noPreco = false;
+  const atualiza = () => { const on = scrollY > 520 && !noPreco; stk.classList.toggle("on", on); stk.setAttribute("aria-hidden", on ? "false" : "true"); stk.tabIndex = on ? 0 : -1; };
+  if ("IntersectionObserver" in window) new IntersectionObserver(es => { noPreco = es[0].isIntersecting; atualiza(); }).observe(alvo);
+  addEventListener("scroll", atualiza, { passive: true });
+  atualiza();
+})();
 document.querySelectorAll("[data-checkout]").forEach(a => {
   const url = CHECKOUT[a.dataset.checkout];
   if (url) a.href = url;
