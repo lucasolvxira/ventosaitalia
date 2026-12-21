@@ -49,6 +49,13 @@ h1 span{color:var(--teal)}
 .shot{flex:0 0 min(72%,270px);scroll-snap-align:center;border:0;padding:0;background:#fff;border-radius:12px;overflow:hidden;cursor:zoom-in;box-shadow:0 10px 26px rgba(0,0,0,.3);aspect-ratio:794/1123}
 .shot img{width:100%;height:100%;object-fit:cover}
 .hint{text-align:center;font-size:.8rem;color:#cfe4ea}
+.uso{flex:0 0 min(80%,340px);scroll-snap-align:center;position:relative;border:0;padding:0;background:#dfeaee;border-radius:16px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/5;box-shadow:0 10px 26px rgba(11,59,79,.25)}
+.uso img{width:100%;height:100%;object-fit:cover;display:block}
+.uso span{position:absolute;left:0;right:0;bottom:0;padding:38px 14px 12px;background:linear-gradient(transparent,rgba(6,34,46,.9));color:#fff;font-weight:700;font-size:.88rem;text-align:left;line-height:1.25}
+.dots{display:flex;justify-content:center;gap:7px;margin:4px 0 2px}
+.dots i{width:8px;height:8px;border-radius:99px;background:#b9ccd3;transition:width .25s,background .25s}
+.dots i.on{width:22px;background:var(--teal)}
+.hint.dk{color:var(--muted)}
 
 .steps{display:grid;gap:10px;margin-top:20px}
 .step{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;background:#fff;border:1px solid #dfeaee;border-radius:16px;padding:12px;box-shadow:0 6px 18px rgba(11,59,79,.07)}
@@ -208,6 +215,22 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
     </ul>
   </div>
 </header>
+
+<!-- 1b. USO NA PRATICA -->
+<section class="soft" id="uso">
+  <div class="wrap">
+    <h2>Nel tuo lavoro, <em>ogni giorno</em></h2>
+    <p class="lead">Sul tablet accanto al lettino, stampata in A4 o sul telefono: la scheda è sempre lì, sotto gli occhi, mentre lavori.</p>
+  </div>
+  <div class="carr">
+    <div class="rail" id="rail2"></div>
+    <button class="seta ant" type="button" aria-label="Foto precedente">‹</button>
+    <button class="seta prox" type="button" aria-label="Foto successiva">›</button>
+  </div>
+  <div class="dots" id="dots2" aria-hidden="true"></div>
+  <p class="hint dk">Tocca una foto per ingrandirla. Le foto illustrano l'uso del materiale.</p>
+  <div class="wrap"><a class="btn go" href="#preco">Voglio l'Atlante</a></div>
+</section>
 
 <!-- 2. DEMONSTRACAO -->
 <section class="dark" id="inside">
@@ -486,6 +509,18 @@ const schede = [
 const shot = (f, t) => `<button class="shot" type="button" data-full="${P}${f}${EXT}" aria-label="Ingrandisci: ${t}"><img src="${P}${f}${EXT}" alt="${t}" width="420" height="594" loading="lazy" decoding="async"></button>`;
 document.getElementById("rail").innerHTML = schede.map(s => shot(...s)).join("");
 
+const usi = [
+  ["uso-01", "Sul telefono, accanto al lettino", "Una professionista consulta la scheda 01 sul telefono mentre applica le coppette"],
+  ["uso-02", "Stampata in A4, in mano", "Un fisioterapista legge la scheda 03 stampata mentre applica una coppetta"],
+  ["uso-03", "In cartella e su tablet", "Schede stampate in cartella e la mappa del corpo sul tablet, sul tavolo di lavoro"],
+  ["uso-04", "Per spiegare al cliente", "Un professionista mostra la mappa del corpo al cliente prima della seduta"],
+  ["uso-05", "Durante la seduta", "La scheda del protocollo schiena completa accanto al lettino durante la seduta"]
+];
+document.getElementById("rail2").innerHTML = usi.map(([f, c, a]) =>
+  `<button class="uso" type="button" data-full="./assets/${f}.webp" aria-label="Ingrandisci: ${c}"><img src="./assets/${f}.webp" alt="${a}" width="900" height="1125" loading="lazy" decoding="async"><span>${c}</span></button>`
+).join("");
+document.getElementById("dots2").innerHTML = usi.map(() => "<i></i>").join("");
+
 const passi = [
   ["scheda-01", "Scegli", "Trova il disturbo", "Cerca per regione del corpo e apri la scheda del disturbo che hai davanti.", "Schede per regione"],
   ["scheda-02", "Guarda", "Vedi dove vanno le coppette", "La figura mostra ogni coppetta numerata e colorata, con i riferimenti ossei.", "Figura e tabella"],
@@ -516,11 +551,18 @@ document.addEventListener("click", e => {
 });
 
 const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
-(() => {
-  const rail = document.getElementById("rail"), box = rail.parentElement;
+const carrossello = (id, dotsId) => {
+  const rail = document.getElementById(id), box = rail.parentElement;
+  const dots = dotsId ? [...document.querySelectorAll("#" + dotsId + " i")] : [];
   let livre = 0, visivel = false;
+  const marca = () => {
+    if (!dots.length) return;
+    const i = Math.round(rail.scrollLeft / (rail.firstElementChild.offsetWidth + 14));
+    dots.forEach((p, k) => p.classList.toggle("on", k === Math.min(i, dots.length - 1)));
+  };
+  rail.addEventListener("scroll", marca, {passive: true}); marca();
   const anda = d => {
-    const passo = rail.querySelector(".shot").offsetWidth + 14, max = rail.scrollWidth - rail.clientWidth;
+    const passo = rail.firstElementChild.offsetWidth + 14, max = rail.scrollWidth - rail.clientWidth;
     let x = rail.scrollLeft + d * passo;
     if (d > 0 && rail.scrollLeft >= max - 5) x = 0;
     if (d < 0 && rail.scrollLeft <= 5) x = max;
@@ -534,7 +576,8 @@ const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!calmo) setInterval(() => {
     if (visivel && !document.hidden && !dlg.open && !up.open && Date.now() > livre) anda(1);
   }, 2800);
-})();
+};
+carrossello("rail"); carrossello("rail2", "dots2");
 if (!calmo && "IntersectionObserver" in window) {
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
