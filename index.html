@@ -4,145 +4,212 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!-- Rastreamento (Utmify/pixel): o Lucas cola aqui o script dele quando for publicar. Nao inventar ID. -->
-<title>Atlante Visivo della Coppettazione: 100 schede visive per disturbi e regioni del corpo</title>
-<meta name="description" content="100 schede visive di coppettazione per disturbi e regioni del corpo: dove, in che ordine e per quanto tempo. Materiale di consultazione per professionisti. Download PDF immediato.">
+<title>Atlante Visivo della Coppettazione: 100 schede visive di consultazione</title>
+<meta name="description" content="100 schede visive di coppettazione organizzate per disturbi e regioni del corpo: posizione delle coppette, sequenza, tecnica, tempi e precauzioni. PDF A4 stampabile, download immediato.">
 <link rel="preload" as="image" href="./assets/mockup-principale.webp" fetchpriority="high">
 <style>
-:root{--red:#b91c1c;--ink:#1f2a44;--petrol:#0b3b4f;--petrol-2:#0f5266;--teal:#0e7490;--sun:#ffc94d;--coral:#e0533d;--cta:#15803d;--cta-d:#106431;--soft:#eef6f8;--muted:#5b6779}
+:root{--red:#b91c1c;--ink:#1f2a44;--petrol:#0b3b4f;--petrol-2:#0f5266;--teal:#0e7490;--sun:#ffc94d;--gold:#d9a628;--coral:#e0533d;--cta:#15803d;--cta-d:#106431;--soft:#eef6f8;--muted:#5b6779}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{max-width:100%;display:block}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
-.topbar{background:var(--red);color:#fff;text-align:center;font-size:clamp(.74rem,3vw,.88rem);font-weight:800;letter-spacing:.05em;line-height:1.35;text-transform:uppercase;padding:10px 12px}
-section{padding:34px 0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.topbar{background:linear-gradient(90deg,#e0401f,#f05a1c);color:#fff;text-align:center;font-size:clamp(.74rem,3.3vw,.95rem);font-weight:800;letter-spacing:.02em;line-height:1.3;text-transform:uppercase;padding:10px 12px}
+section{padding:36px 0}
 .dark{background:linear-gradient(160deg,var(--petrol),var(--petrol-2));color:#fff}
 h1,h2,h3{line-height:1.14;font-weight:800;letter-spacing:-.018em;font-family:"Avenir Next",system-ui,-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,sans-serif}
-h2{font-size:clamp(1.5rem,4.6vw,2.2rem);text-align:center;text-wrap:balance}
+h2{font-size:clamp(1.45rem,4.6vw,2.2rem);text-align:center;text-wrap:balance}
 h2 em{font-style:normal;color:var(--teal)}
 .dark h2 em{color:var(--sun)}
-.lead{max-width:660px;margin:12px auto 0;text-align:center;color:var(--muted);text-wrap:balance}
+.lead{max-width:680px;margin:10px auto 0;text-align:center;color:var(--muted);text-wrap:balance}
 .dark .lead{color:#cfe4ea}
-.btn{display:block;width:fit-content;max-width:100%;margin:18px auto 0;background:var(--cta);color:#fff;text-decoration:none;text-align:center;font-weight:800;padding:16px 30px;border-radius:12px;box-shadow:0 5px 0 var(--cta-d);transition:transform .15s;border:0;font-size:1rem;font-family:inherit;cursor:pointer}
+.btn{display:block;width:fit-content;max-width:100%;margin:20px auto 0;background:var(--cta);color:#fff;text-decoration:none;text-align:center;font-weight:800;letter-spacing:.02em;text-transform:uppercase;padding:16px 28px;border-radius:12px;box-shadow:0 5px 0 var(--cta-d);transition:transform .15s;border:0;font-size:1rem;font-family:inherit;cursor:pointer}
 .btn:hover{transform:translateY(-2px)}
-.btn.alt{background:#fff;color:var(--ink);border:2px solid #cfdde3;box-shadow:none}
+.btn.alt{background:#fff;color:var(--ink);border:2px solid #cfdde3;box-shadow:none;text-transform:none}
 .btn:focus-visible,.shot:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 
 .hero,.soft{background-color:#f3f8f9;background-image:linear-gradient(rgba(14,116,144,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(14,116,144,.07) 1px,transparent 1px);background-size:30px 30px}
-.hero{padding:16px 0 28px;text-align:center}
-.badge{display:inline-block;background:#fff;border:1px solid #d7e7ec;border-radius:999px;padding:7px 15px;font-size:.78rem;font-weight:700;color:var(--petrol-2)}
-.kicker{margin-top:12px;font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
-h1{font-size:clamp(1.55rem,5.4vw,2.75rem);text-transform:uppercase;margin:8px auto 0;max-width:900px;text-wrap:balance}
+.hero{padding:14px 0 28px;text-align:center}
+.kicker{font-size:clamp(.6rem,2.7vw,.74rem);font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--petrol-2);display:inline-block;border:1px solid #cfe1e7;background:#fff;border-radius:999px;padding:6px 12px}
+h1{font-size:clamp(1.4rem,5.6vw,2.5rem);margin:10px auto 0;max-width:880px;text-wrap:balance}
 h1 span{color:var(--teal)}
-.sub{max-width:720px;margin:10px auto 0;font-size:clamp(1rem,2.4vw,1.15rem);font-weight:600;text-wrap:balance}
-.sub2{max-width:620px;margin:6px auto 0;color:var(--muted)}
-.hero-img{width:min(640px,100%);height:auto;margin:14px auto 0;aspect-ratio:1/1}
+.sub{max-width:720px;margin:10px auto 0;font-size:clamp(.96rem,2.4vw,1.12rem);font-weight:500;text-wrap:balance;color:#33405a}
+.sub2{max-width:620px;margin:6px auto 0;color:var(--muted);font-size:.92rem}
+.hero-img{width:min(560px,100%);height:auto;margin:10px auto 0;aspect-ratio:1/1}
 .ticks{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;margin-top:14px;font-size:.84rem;font-weight:600;color:var(--muted);list-style:none}
 .ticks li::before{content:"✓ ";color:var(--cta);font-weight:800}
-.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:760px;margin:18px auto 0}
-.nums div{background:#fff;border:1px solid #d7e7ec;border-radius:14px;padding:10px 6px}
-.nums b{display:block;font-size:clamp(1.3rem,5vw,1.8rem);color:var(--teal);line-height:1}
-.nums span{display:block;margin-top:4px;font-size:.72rem;font-weight:700;color:var(--muted);line-height:1.25}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:720px;margin:4px auto 0}
+.nums div{background:#fff;border:1px solid #d7e7ec;border-top:3px solid var(--gold);border-radius:12px;padding:10px 6px}
+.nums b{display:block;font-size:clamp(1.3rem,5vw,1.8rem);color:var(--petrol-2);line-height:1}
+.nums span{display:block;margin-top:5px;font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);line-height:1.25}
 
-.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 18px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 18px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
 .rail::-webkit-scrollbar{display:none}
-.shot{flex:0 0 min(72%,270px);scroll-snap-align:center;border:0;padding:0;background:#fff;border-radius:12px;overflow:hidden;cursor:zoom-in;box-shadow:0 10px 26px rgba(0,0,0,.3);aspect-ratio:794/1123}
-.shot img{width:100%;height:100%;object-fit:cover}
-.hint{text-align:center;font-size:.8rem;color:#cfe4ea}
-.uso{flex:0 0 min(80%,340px);scroll-snap-align:center;position:relative;border:0;padding:0;background:#dfeaee;border-radius:16px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/5;box-shadow:0 10px 26px rgba(11,59,79,.25)}
+.shot{flex:0 0 min(86%,380px);scroll-snap-align:center;border:0;padding:0;background:#fff;border-radius:10px;overflow:hidden;cursor:zoom-in;box-shadow:0 10px 26px rgba(0,0,0,.3);aspect-ratio:1000/1414;position:relative}
+.shot img{width:100%;height:100%;object-fit:contain;background:#fff}
+.lens{position:absolute;right:8px;bottom:8px;width:32px;height:32px;border-radius:50%;background:rgba(11,59,79,.85);display:grid;place-items:center;pointer-events:none}
+.lens svg{width:16px;height:16px}
+.hint{text-align:center;font-size:.82rem;color:#cfe4ea;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 16px}
+.hint svg{width:15px;height:15px;flex:none}
+.hint.dk{color:var(--muted)}
+.uso{flex:0 0 min(86%,400px);scroll-snap-align:center;position:relative;border:0;padding:0;background:#dfeaee;border-radius:16px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/5;box-shadow:0 12px 30px rgba(11,59,79,.28)}
 .uso img{width:100%;height:100%;object-fit:cover;display:block}
-.uso span{position:absolute;left:0;right:0;bottom:0;padding:38px 14px 12px;background:linear-gradient(transparent,rgba(6,34,46,.9));color:#fff;font-weight:700;font-size:.88rem;text-align:left;line-height:1.25}
-.dots{display:flex;justify-content:center;gap:7px;margin:4px 0 2px}
+.uso span{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 13px;background:linear-gradient(transparent,rgba(6,34,46,.9));color:#fff;font-weight:700;font-size:.92rem;text-align:left;line-height:1.25}
+.dots{display:flex;justify-content:center;gap:7px;margin:4px 0 6px}
 .dots i{width:8px;height:8px;border-radius:99px;background:#b9ccd3;transition:width .25s,background .25s}
 .dots i.on{width:22px;background:var(--teal)}
-.hint.dk{color:var(--muted)}
+.dark .dots i{background:rgba(255,255,255,.3)}.dark .dots i.on{background:var(--sun)}
+.note{text-align:center;font-size:.76rem;color:var(--muted);margin-top:4px;padding:0 16px}
 
-.steps{display:grid;gap:10px;margin-top:20px}
-.step{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;background:#fff;border:1px solid #dfeaee;border-radius:16px;padding:12px;box-shadow:0 6px 18px rgba(11,59,79,.07)}
-.step .shot{flex:none;box-shadow:0 4px 12px rgba(0,0,0,.18);border-radius:9px}
-.step small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
-.step h3{font-size:1.02rem;margin:3px 0 5px}
-.step p{font-size:.9rem;color:var(--muted);line-height:1.45}
+/* dor */
+.pain{max-width:700px;margin:14px auto 0;text-align:center;color:var(--muted)}
+.pain p+p{margin-top:10px}
+.pain strong{color:var(--ink)}
+.q4{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.q4 div{background:#fff;border:1px solid #dfeaee;border-radius:14px;padding:14px 12px;text-align:center;box-shadow:0 6px 16px rgba(11,59,79,.06)}
+.q4 svg{width:34px;height:34px;margin:0 auto 8px;display:block}
+.q4 b{font-size:.92rem;line-height:1.25;display:block}
+.answer{text-align:center;font-weight:800;margin-top:22px;font-size:1.08rem;color:var(--petrol-2);text-wrap:balance}
+.dark .answer{color:var(--sun)}
 
-.cards{display:grid;gap:10px;margin-top:20px}
-.card{background:#fff;color:var(--ink);border-radius:16px;padding:14px;border:1px solid #dfeaee}
-.card h3{font-size:1rem;margin-bottom:6px}
-.card p{font-size:.91rem;color:var(--muted)}
-.card i{font-style:normal;font-size:1.5rem;display:block;margin-bottom:6px}
-.answer{text-align:center;font-weight:800;margin-top:26px;color:var(--sun)}
+/* prima/dopo */
+.vs{display:grid;gap:12px;margin-top:20px;max-width:920px;margin-left:auto;margin-right:auto}
+.vs>div{border-radius:18px;padding:18px 16px}
+.vs h3{font-size:.95rem;letter-spacing:.1em;margin-bottom:10px}
+.vs ul{list-style:none}
+.vs li{position:relative;padding:7px 0 7px 30px;font-size:.94rem;border-top:1px solid rgba(0,0,0,.06)}
+.vs li:first-child{border-top:0}
+.vs li::before{position:absolute;left:0;top:7px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:800;color:#fff}
+.vs .no{background:#fdeeec;border:1px solid #f3cbc4}.vs .no h3{color:var(--red)}
+.vs .no li::before{content:"✕";background:#d9493a}
+.vs .yes{background:#e9f6ed;border:1px solid #b8e2c4}.vs .yes h3{color:var(--cta-d)}
+.vs .yes li::before{content:"✓";background:var(--cta)}
 
-.box{max-width:620px;margin:20px auto 0;background:#fff;color:var(--ink);border-radius:22px;padding:16px;box-shadow:0 16px 40px rgba(0,0,0,.28)}
-.pill{display:block;width:fit-content;margin:0 auto 14px;background:var(--sun);border-radius:999px;padding:7px 16px;font-size:.78rem;font-weight:800}
+/* 3 passi */
+.how{display:grid;gap:12px;margin-top:22px}
+.pass{background:#fff;border:1px solid #dfeaee;border-radius:18px;overflow:hidden;box-shadow:0 8px 22px rgba(11,59,79,.08);display:grid;grid-template-columns:118px 1fr;align-items:center}
+.pass .shot{flex:none;border-radius:0;box-shadow:none;height:100%;aspect-ratio:auto;min-height:150px}
+.pass .shot img{object-fit:cover;object-position:top}
+.pass>div{padding:14px}
+.pass .n{display:flex;align-items:center;gap:8px;font-size:.8rem;font-weight:800;letter-spacing:.1em;color:var(--teal)}
+.pass .n svg{width:28px;height:28px;flex:none}
+.pass .n b{font-size:1.3rem;color:var(--gold);letter-spacing:0}
+.pass p{font-size:.9rem;color:var(--muted);margin-top:6px;line-height:1.45}
+
+/* categorie */
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.cat{background:#fff;border:1px solid #dfeaee;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 18px rgba(11,59,79,.07)}
+.cat .shot{flex:none;border-radius:0;box-shadow:none;aspect-ratio:4/3}
+.cat .shot img{object-fit:cover;object-position:center 42%}
+.cat>div{padding:10px 11px 12px}
+.cat h3{font-size:.92rem;line-height:1.2}
+.cat ul{list-style:none;margin-top:6px;display:flex;flex-wrap:wrap;gap:4px}
+.cat li{font-size:.7rem;font-weight:700;background:var(--soft);color:var(--petrol-2);border-radius:6px;padding:3px 6px;line-height:1.2}
+.disclaim{max-width:720px;margin:16px auto 0;text-align:center;font-size:.8rem;color:var(--muted)}
+
+/* struttura */
+.anat{display:grid;gap:18px;margin-top:22px;align-items:center}
+.fig{position:relative;max-width:520px;margin:0 auto;width:100%}
+.fig .shot{flex:none;width:100%;display:block;cursor:zoom-in}
+.mk{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;background:var(--gold);color:var(--petrol);font-weight:800;font-size:.85rem;display:grid;place-items:center;box-shadow:0 0 0 3px #fff,0 4px 10px rgba(0,0,0,.35);pointer-events:none}
+.six{display:grid;gap:8px}
+.six div{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;background:#fff;border:1px solid #dfeaee;border-radius:14px;padding:11px 12px}
+.six i{font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--petrol);font-weight:800;display:grid;place-items:center}
+.six h3{font-size:.98rem}
+.six p{font-size:.86rem;color:var(--muted);margin-top:2px;line-height:1.4}
+
+/* galleria 2 */
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.grid4 .shot{flex:none;width:100%;box-shadow:0 8px 20px rgba(0,0,0,.28)}
+
+/* ricevi */
+.box{max-width:760px;margin:22px auto 0;background:#fff;color:var(--ink);border-radius:22px;padding:16px;box-shadow:0 16px 40px rgba(11,59,79,.18);border:2px solid var(--sun)}
+.pill{display:block;width:fit-content;margin:0 auto 14px;background:var(--sun);border-radius:999px;padding:7px 16px;font-size:.78rem;font-weight:800;letter-spacing:.04em}
 .box>img{border-radius:14px;width:100%;height:auto;margin:0 auto;aspect-ratio:1200/944}
-.box h3{text-align:center;font-size:1.2rem;margin-top:16px}
+.box h3{text-align:center;font-size:1.25rem;margin-top:14px}
 .list{list-style:none;margin-top:14px}
 .list li{position:relative;padding:7px 0 7px 28px;border-top:1px solid #e8eff2;font-size:.93rem}
 .list li::before{content:"✓";position:absolute;left:3px;color:var(--cta);font-weight:800}
 .list li.bonus{color:var(--cta-d);font-weight:700}
-.list ul{list-style:none;margin-top:4px}
-.list ul li{border:0;padding:2px 0 2px 18px;font-size:.84rem;color:var(--cta-d);font-weight:600}
-.list ul li::before{content:"+";left:2px}
 .list li.off{color:#9aa5b3}
 .list li.off::before{content:"–";color:#9aa5b3}
+@media(min-width:620px){.box .list.two{columns:2;column-gap:22px}.box .list.two li{break-inside:avoid}}
 
-.cover{border-radius:12px;overflow:hidden;margin-bottom:14px;background:#eef6f8;aspect-ratio:700/990}
-.cover img{width:100%;height:100%;object-fit:cover}
-.incl{display:block;margin-top:auto;background:#e6f5ea;color:var(--cta-d);border:1px solid #b8e2c4;border-radius:10px;padding:8px 12px;font-size:.8rem;font-weight:800;text-align:center}
-.incl::before{content:"✓ "}
-.cards.bon .card{display:flex;flex-direction:column}
-.cards.bon .card p{margin-bottom:12px}
-.cards.bon h3 span{display:block;font-size:.74rem;letter-spacing:.1em;color:var(--teal);margin-bottom:3px}
-.allin{max-width:620px;margin:20px auto 0;background:#e6f5ea;border:2px solid #b8e2c4;border-radius:18px;padding:16px;text-align:center}
-.allin b{display:block;font-size:1.12rem;color:var(--cta-d)}
-.allin p{margin-top:4px;color:var(--ink);font-size:.93rem}
-.strip{background:var(--teal);color:#fff;text-align:center;padding:16px 0}
-.strip b{display:block;font-size:clamp(1.05rem,3.8vw,1.3rem);line-height:1.25}
-.strip p{margin-top:4px;font-size:.9rem;color:#e0f2f6;text-wrap:balance}
+/* bonus */
+.pre{text-align:center;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:clamp(1.3rem,4vw,1.7rem);color:var(--sun)}
+.bon{display:grid;gap:14px;margin-top:22px}
+.bcard{background:#fff;color:var(--ink);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;border:1px solid rgba(255,201,77,.6);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.cover{aspect-ratio:4/3;background:#eef6f8;position:relative;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.cover.ph{background:radial-gradient(circle at 50% 35%,#15617a,var(--petrol) 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:20px;gap:12px}
+.cover.ph svg{width:70px;height:70px}
+.cover.ph b{font-size:1.02rem;line-height:1.2;max-width:240px;text-transform:uppercase;letter-spacing:.03em}
+.cover.ph small{font-size:.68rem;font-weight:800;letter-spacing:.14em;color:var(--sun)}
+.bcard>div{padding:14px 14px 16px;display:flex;flex-direction:column;flex:1}
+.bcard small.bn{font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--teal)}
+.bcard h3{font-size:1.02rem;margin:3px 0 6px}
+.bcard p{font-size:.9rem;color:var(--muted);margin-bottom:12px}
+.incl{margin-top:auto;border-top:1px dashed #d7e7ec;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.incl em{font-style:normal;font-size:.68rem;font-weight:800;letter-spacing:.08em;color:var(--petrol-2)}
+.free{text-align:right}
+.free b{display:inline-block;background:var(--cta);color:#fff;font-weight:800;font-size:.85rem;letter-spacing:.08em;border-radius:7px;padding:4px 10px}
+.free span{display:block;font-size:.7rem;color:var(--muted);margin-top:2px}
+.strip{background:#e6f5ea;border-top:1px solid #b8e2c4;border-bottom:1px solid #b8e2c4;text-align:center;padding:26px 0}
+.strip b{display:block;font-size:clamp(1.2rem,4.4vw,1.6rem);line-height:1.2;color:var(--petrol)}
+.strip p{margin:6px auto 0;max-width:560px;font-size:.95rem;color:var(--ink);text-wrap:balance}
 
-.fit{display:grid;gap:12px;margin-top:20px}
-.fit>div{border-radius:16px;padding:16px;border:2px solid #dfeaee;background:#fff}
-.fit h3{font-size:1.05rem;margin-bottom:8px}
-.fit .yes{border-color:#b8e2c4}.fit .no{border-color:#f0d0cb}
-.fit ul{list-style:none}
-.fit li{position:relative;padding:5px 0 5px 24px;font-size:.92rem;color:var(--muted)}
-.fit .yes li::before{content:"✓";position:absolute;left:2px;color:var(--cta);font-weight:800}
-.fit .no li::before{content:"×";position:absolute;left:3px;color:var(--red);font-weight:800}
-
-.six{display:grid;gap:10px;margin-top:20px}
-.six .card{border-top:4px solid var(--teal)}
-.six .card small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.1em;color:var(--teal);margin-bottom:3px}
-
-.plans{display:grid;gap:26px;max-width:960px;margin:26px auto 0}
-.plan{position:relative;background:#fff;color:var(--ink);border-radius:22px;padding:22px 16px 18px;border:3px solid #cfdde3;box-shadow:0 14px 34px rgba(0,0,0,.25)}
-.plan.best{border-color:var(--sun);box-shadow:0 0 0 5px rgba(255,201,77,.22),0 18px 46px rgba(0,0,0,.34)}
-.tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--sun);color:var(--ink);letter-spacing:.08em;box-shadow:0 4px 12px rgba(0,0,0,.2);border-radius:999px;padding:6px 16px;font-size:.74rem;font-weight:800;white-space:nowrap}
+/* piani */
+.plans{display:grid;gap:26px;max-width:960px;margin:28px auto 0}
+.plan{position:relative;background:#fff;color:var(--ink);border-radius:22px;padding:22px 16px 18px;border:2px solid #cfdde3;box-shadow:0 14px 34px rgba(0,0,0,.22)}
+.plan.best{border:3px solid var(--sun);box-shadow:0 0 0 5px rgba(255,201,77,.22),0 18px 46px rgba(0,0,0,.34)}
+.tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(180deg,#ffd76e,#e7b236);color:var(--ink);letter-spacing:.06em;box-shadow:0 4px 12px rgba(0,0,0,.2);border-radius:999px;padding:6px 16px;font-size:.72rem;font-weight:800;white-space:nowrap}
 .plan h3{text-align:center;text-transform:uppercase;letter-spacing:.06em;font-size:1.05rem}
-.plan .pimg{width:100%;height:auto;margin:14px auto 0;border-radius:14px;aspect-ratio:1/1}
-.price{text-align:center;font-size:3.2rem;font-weight:800;line-height:1;margin-top:18px}
+.plan .pimg{width:100%;height:auto;margin:12px auto 0;border-radius:14px;aspect-ratio:1/1}
+.price{text-align:center;font-size:3.2rem;font-weight:800;line-height:1;margin-top:16px}
 .once{text-align:center;font-size:.8rem;color:var(--muted);margin-top:6px}
 .plan .btn{width:100%;margin-top:18px}
+.plan .btn.lite{box-shadow:0 4px 0 var(--cta-d);font-size:.95rem}
 .secure{text-align:center;font-size:.8rem;color:var(--muted);margin-top:12px}
 .secure::before{content:"🔒 "}
 .vat{text-align:center;font-size:.78rem;color:#cfe4ea;margin-top:18px}
-.miniguar{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:12px;font-size:.84rem;font-weight:700;color:var(--cta-d)}
 
-.guar{max-width:680px;margin:0 auto;text-align:center;border:2px solid var(--sun);border-radius:22px;padding:20px 16px}
-.seal{width:150px;height:150px;margin:0 auto 12px}
-.guar p{margin-top:10px;color:var(--muted)}
+/* garanzia */
+.guar{max-width:700px;margin:0 auto;text-align:center}
+.seal{width:156px;height:156px;margin:0 auto 14px}
+.guar p{margin:12px auto 0;color:var(--muted);max-width:580px}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px;list-style:none}
+.trust li{font-size:.82rem;font-weight:700;color:var(--petrol-2);background:var(--soft);border:1px solid #d7e7ec;border-radius:999px;padding:6px 12px}
+.trust li::before{content:"✓ ";color:var(--cta)}
+
+/* accesso */
+.acc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.acc div{background:#fff;border:1px solid #dfeaee;border-radius:16px;padding:14px 12px;text-align:center}
+.acc svg{width:40px;height:40px;margin:0 auto 8px;display:block}
+.acc h3{font-size:.95rem}
+.acc p{font-size:.84rem;color:var(--muted);margin-top:4px;line-height:1.4}
+.digi{max-width:640px;margin:18px auto 0;background:#fff;border:2px solid var(--teal);border-radius:14px;padding:12px 14px;text-align:center;font-size:.92rem;font-weight:600}
+.digi b{color:var(--teal)}
+
 .faq{max-width:760px;margin:20px auto 0;display:grid;gap:8px}
 details{background:#fff;border:1px solid #dfeaee;border-radius:14px;padding:0 16px}
-summary{cursor:pointer;font-weight:700;padding:12px 0}
+summary{cursor:pointer;font-weight:700;padding:13px 0}
 details p{padding:0 0 16px;color:var(--muted);font-size:.93rem}
+.final{text-align:center}
+.final p{max-width:600px;margin:10px auto 0;color:#cfe4ea;text-wrap:balance}
 footer{background:#0a2633;color:#a9c0c9;padding:34px 0;font-size:.78rem;text-align:center}
 footer b{color:#fff}
 footer p{max-width:760px;margin:10px auto 0}
 footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:16px}
 footer a{color:#cfe4ea}
 
-dialog{border:0;padding:0;background:transparent;max-width:min(94vw,720px);max-height:94vh;margin:auto}
-dialog::backdrop{background:rgba(5,18,25,.88)}
-dialog img{max-height:86vh;margin:0 auto;border-radius:10px}
-dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);border:0;border-radius:999px;padding:9px 22px;font-weight:700;cursor:pointer}
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,900px);max-height:96vh;margin:auto}
+dialog::backdrop{background:rgba(5,18,25,.92)}
+#zoom .zi{position:relative}
+#zoom img{max-height:84vh;width:auto;margin:0 auto;border-radius:8px;background:#fff;touch-action:pinch-zoom}
+#zoom .zb{display:flex;justify-content:center;gap:10px;margin-top:10px}
+#zoom .zb button{background:#fff;color:var(--ink);border:0;border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer;font-family:inherit;font-size:.95rem}
+#zoom .zb .nv{background:var(--sun);min-width:44px}
+#zoom .zc{color:#cfe4ea;text-align:center;font-size:.78rem;margin-top:6px}
 #upsell{max-width:min(94vw,460px)}
 #upsell .up{background:#fff;color:var(--ink);border-radius:22px;padding:22px 18px;text-align:center;border:3px solid var(--sun)}
 #upsell .up h3{font-size:1.25rem;margin-top:8px}
@@ -157,23 +224,31 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
 @keyframes chama{0%{box-shadow:0 0 0 0 rgba(255,201,77,.95)}100%{box-shadow:0 0 0 18px rgba(255,201,77,0)}}
 .carr{position:relative}
 .seta{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:var(--sun);color:var(--ink);font-size:1.7rem;line-height:1;font-weight:800;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.35);display:grid;place-items:center;padding:0 0 4px}
-.seta.ant{left:8px}.seta.prox{right:8px}
+.seta.ant{left:6px}.seta.prox{right:6px}
 .seta:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media(prefers-reduced-motion:no-preference){
-  a.btn.go{animation:pulsa 2s ease-in-out infinite;position:relative;overflow:hidden}
-  a.btn.go::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);animation:brilho 2.8s ease-in-out infinite;pointer-events:none}
-  .rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
-  .rv.lado{transform:translateX(-26px)}
+  a.btn.go{animation:pulsa 2.4s ease-in-out infinite;position:relative;overflow:hidden}
+  a.btn.go::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);animation:brilho 3s ease-in-out infinite;pointer-events:none}
+  .rv{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
   .rv.in{opacity:1;transform:none}
 }
-@keyframes pulsa{50%{transform:scale(1.045)}}
+@keyframes pulsa{50%{transform:scale(1.035)}}
 @keyframes brilho{55%,100%{left:130%}}
-@media(min-width:900px){.hero h1{font-size:2.35rem}}
 @media(min-width:760px){
-  .steps{grid-template-columns:1fr 1fr}
-  .cards.c3,.six{grid-template-columns:repeat(3,1fr)}
-  .fit{grid-template-columns:1fr 1fr}
+  section{padding:56px 0}
+  .hero{padding:26px 0 40px}
+  .vs{grid-template-columns:1fr 1fr}
+  .how{grid-template-columns:repeat(3,1fr)}
+  .pass{grid-template-columns:1fr;align-items:stretch}
+  .pass .shot{aspect-ratio:4/3;min-height:0}
+  .q4{grid-template-columns:repeat(4,1fr)}
+  .cats{grid-template-columns:repeat(4,1fr)}
+  .acc{grid-template-columns:repeat(4,1fr)}
+  .grid4{grid-template-columns:repeat(4,1fr);gap:16px}
+  .bon{grid-template-columns:repeat(3,1fr)}
+  .anat{grid-template-columns:1fr 1fr}
   .plans{grid-template-columns:1fr 1fr;align-items:start}
+  .shot{flex-basis:340px}
 }
 @media(max-width:759px){
   .plans .plan.best{order:-1}
@@ -182,56 +257,36 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
 }
 .stk{display:none}
 @media(max-width:759px){
-  a.btn.go.stk{display:block;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:20;margin:0;width:auto;max-width:none;padding:14px 18px;transform:translateY(140%);transition:transform .25s ease;box-shadow:0 5px 0 var(--cta-d),0 10px 26px rgba(0,0,0,.35);animation:none;overflow:visible}
+  a.btn.go.stk{display:block;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:20;margin:0;width:auto;max-width:none;padding:13px 18px;font-size:.92rem;transform:translateY(140%);transition:transform .25s ease;box-shadow:0 5px 0 var(--cta-d),0 10px 26px rgba(0,0,0,.35);animation:none;overflow:visible}
   a.btn.go.stk::after{display:none}
   a.btn.go.stk.on{transform:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-.topbar{background:linear-gradient(90deg,#c2410c,#dc2626)}
-.shot{flex-basis:min(78%,320px)}
-.soft .answer{color:var(--teal)}
-.ba{display:grid;gap:12px;margin-top:20px}
-.ba>div{border-radius:16px;padding:16px;border:2px solid #dfeaee;background:#fff}
-.ba h3{font-size:1.05rem;margin-bottom:8px}
-.ba ul{list-style:none}
-.ba li{position:relative;padding:5px 0 5px 24px;font-size:.92rem;color:var(--muted)}
-.ba .pre{border-color:#f0d0cb}.ba .post{border-color:#b8e2c4}
-.ba .pre li::before{content:"×";position:absolute;left:3px;color:var(--red);font-weight:800}
-.ba .post li::before{content:"✓";position:absolute;left:2px;color:var(--cta);font-weight:800}
-.cats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
-.cat{background:#fff;border:1px solid #dfeaee;border-top:5px solid var(--c);border-radius:14px;padding:12px}
-.cat b{display:block;font-size:.95rem;line-height:1.2;color:var(--c)}
-.cat span{display:block;margin-top:5px;font-size:.82rem;color:var(--muted);line-height:1.35}
-.cover.tile{aspect-ratio:16/9;display:grid;place-items:center;align-content:center;gap:2px;background:linear-gradient(150deg,var(--petrol),var(--teal));color:#fff;text-align:center}
-.cover.tile b{font-size:.8rem;letter-spacing:.16em;color:var(--sun)}
-.cover.tile span{font-size:2.4rem;line-height:1.1}
-.cards.acc .card small{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;margin-bottom:8px}
-.dark .step h3{color:var(--ink)}
-@media(min-width:760px){.ba{grid-template-columns:1fr 1fr}.cats{grid-template-columns:repeat(4,1fr)}.cards.acc{grid-template-columns:repeat(4,1fr)}.steps{grid-template-columns:repeat(3,1fr)}.steps .step{grid-template-columns:1fr;text-align:center}.steps .step .shot{width:120px;margin:0 auto}}</style>
+</style>
 </head>
 <body>
 
-<div class="topbar" id="topbar">Accesso immediato al PDF · Garanzia di 14 giorni</div>
+<!-- 1. BARRA SUPERIOR (data automatica, fuso Europe/Rome) -->
+<div class="topbar" role="note">⚡ Offerta speciale attiva oggi<span id="oggi"></span></div>
 
 <!-- 2. HERO -->
 <header class="hero">
   <div class="wrap">
-    <span class="badge">🔒 Pagamento sicuro</span>
-    <p class="kicker">Atlante Visivo della Coppettazione</p>
-    <h1>100 schede visive di coppettazione per disturbi e regioni del corpo: <span>dove, in che ordine e per quanto tempo</span></h1>
-    <p class="sub">Lombalgia, trapezio, cervicale, anca, gambe e altri disturbi. Ogni scheda mostra la posizione delle coppette, la sequenza, la tecnica, i tempi e le precauzioni.</p>
-    <p class="sub2">Per massaggiatori, massofisioterapisti, fisioterapisti e operatori del benessere formati in coppettazione, nel rispetto delle competenze di ciascuna professione.</p>
-    <img class="hero-img" src="./assets/mockup-principale.webp" width="1400" height="1400" alt="L'Atlante Visivo della Coppettazione: schede di esempio e bonus" fetchpriority="high">
+    <p class="kicker">Atlante digitale di consultazione professionale</p>
+    <h1><span>100 schede visive</span> di coppettazione per <span>disturbi e regioni del corpo</span>: <span>dove, in che ordine e per quanto tempo.</span></h1>
+    <p class="sub">Un atlante pratico e illustrato per consultare le informazioni relative a disturbi, condizioni e regioni del corpo, con posizione delle coppette, sequenza, tecnica, tempi e precauzioni.</p>
+    <p class="sub2">Da consultare sul telefono, sul tablet o da stampare in A4 e tenere sempre accanto al lettino.</p>
+    <img class="hero-img" src="./assets/mockup-principale.webp" width="1400" height="1400" alt="L'Atlante Visivo della Coppettazione con schede di esempio e bonus" fetchpriority="high">
     <div class="nums">
-      <div><b>100</b><span>schede visive</span></div>
-      <div><b>6</b><span>bonus nel Completo</span></div>
-      <div><b>A4</b><span>pronte da stampare</span></div>
+      <div><b>100</b><span>Schede visive</span></div>
+      <div><b>6</b><span>Bonus professionali</span></div>
+      <div><b>A4</b><span>Formato stampabile</span></div>
     </div>
-    <a class="btn go" href="#preco">Voglio l'Atlante</a>
+    <a class="btn go" href="#preco">Voglio il mio Atlante</a>
     <ul class="ticks">
-      <li>Download PDF immediato</li>
+      <li>Download immediato</li>
+      <li>Pagamento unico</li>
       <li>Garanzia di 14 giorni</li>
-      <li>Pagamento unico, nessun abbonamento</li>
     </ul>
   </div>
 </header>
@@ -239,78 +294,88 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
 <!-- 3. PRIMA GALLERIA -->
 <section class="dark" id="inside">
   <div class="wrap">
-    <h2>Guarda le schede <em>da vicino</em></h2>
-    <p class="lead">Schede vere dell'atlante. Ognuna risponde a ciò che ti chiedi prima di applicare: dove, in che ordine, per quanto tempo e quando no.</p>
+    <h2>Guarda <em>da vicino</em> le schede che riceverai</h2>
+    <p class="lead">Schede illustrate, organizzate per disturbo e regione del corpo, pensate per una consultazione semplice durante il lavoro quotidiano.</p>
   </div>
   <div class="carr">
     <div class="rail" id="rail"></div>
     <button class="seta ant" type="button" aria-label="Scheda precedente">‹</button>
     <button class="seta prox" type="button" aria-label="Scheda successiva">›</button>
   </div>
-  <p class="hint">Tocca una scheda per vederla in grande.</p>
-  <div class="wrap"><a class="btn go" href="#preco">Sì, voglio tutte le 100 schede</a></div>
+  <div class="dots" id="dots1" aria-hidden="true"></div>
+  <p class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg>Tocca una scheda per ingrandirla e scoprirne tutti i dettagli.</p>
 </section>
 
-<!-- 4. IDENTIFICACAO COM A DOR -->
+<!-- 4. DOR -->
 <section class="soft">
   <div class="wrap">
-    <h2>Il cliente è sul lettino. <em>L'informazione giusta, dov'è?</em></h2>
-    <p class="lead">Sai cosa vuoi fare. Quello che manca, nel momento giusto, è avere sotto gli occhi punto, sequenza e tempo.</p>
-    <div class="cards c3">
-      <div class="card"><i>📍</i><h3>«Dove le metto, e quante?»</h3><p>Ricordi il disturbo, ma non la posizione esatta di ogni coppetta rispetto ai punti di riferimento.</p></div>
-      <div class="card"><i>⏱️</i><h3>«Per quanto tempo?»</h3><p>Fissa, scorrevole o flash: tempi, pressione e frequenza cambiano da un caso all'altro.</p></div>
-      <div class="card"><i>🔴</i><h3>«Dopo quanto passano i segni?»</h3><p>È una domanda molto frequente, e vuoi rispondere con sicurezza e con parole semplici.</p></div>
-      <div class="card"><i>⚠️</i><h3>«Quando NON posso applicarla?»</h3><p>Gravidanza, anticoagulanti, pelle lesa: il dubbio arriva quando il cliente è già sul lettino.</p></div>
-      <div class="card"><i>📚</i><h3>Libri, PDF e appunti sparsi</h3><p>Cerchi la figura giusta tra più fonti, proprio mentre il cliente ti aspetta.</p></div>
-      <div class="card"><i>🤝</i><h3>Sbagliare davanti al cliente</h3><p>Lavorare a intuito, senza avere sotto gli occhi punto, sequenza e tempo, ti toglie sicurezza.</p></div>
+    <h2>Il cliente è già sul lettino. <em>Hai tutto quello che ti serve a portata di mano?</em></h2>
+    <div class="pain">
+      <p>Il cliente ti racconta il suo disturbo. Hai le coppette pronte, ma vuoi verificare la posizione, la sequenza, la tecnica o i tempi di applicazione.</p>
+      <p>Cercare tra libri, appunti e video proprio durante una seduta può farti perdere tempo prezioso.</p>
+      <p>Con l'<strong>Atlante Visivo della Coppettazione</strong> hai un materiale organizzato per disturbo e regione del corpo, da consultare ogni volta che ti serve un riferimento.</p>
     </div>
-    <p class="answer">Per questo esiste l'Atlante.</p>
+    <div class="q4">
+      <div><svg viewBox="0 0 40 40" fill="none" stroke="#0e7490" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 36s11-10.5 11-19a11 11 0 0 0-22 0c0 8.5 11 19 11 19Z"/><circle cx="20" cy="17" r="4" fill="#ffc94d" stroke="#0e7490"/></svg><b>Dove posizionare le coppette?</b></div>
+      <div><svg viewBox="0 0 40 40" fill="none" stroke="#0e7490" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="10" r="4" fill="#ffc94d"/><circle cx="8" cy="30" r="4"/><path d="M16 10h18M16 20h18M16 30h18"/><circle cx="8" cy="20" r="4"/></svg><b>Quale sequenza consultare?</b></div>
+      <div><svg viewBox="0 0 40 40" fill="none" stroke="#0e7490" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="22" r="13"/><path d="M20 14v8l5 4M16 4h8"/><circle cx="20" cy="22" r="2" fill="#ffc94d"/></svg><b>Quali tempi e tecniche considerare?</b></div>
+      <div><svg viewBox="0 0 40 40" fill="none" stroke="#0e7490" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4 34 9v10c0 9-6 14.5-14 17-8-2.5-14-8-14-17V9Z"/><path d="M20 13v9" stroke="#e0533d"/><circle cx="20" cy="27" r="1.4" fill="#e0533d" stroke="#e0533d"/></svg><b>Quali precauzioni verificare?</b></div>
+    </div>
+    <p class="answer">Tutte le informazioni organizzate in un unico atlante visivo.</p>
+    <a class="btn go" href="#categorie" data-scroll>Scopri le 100 schede</a>
   </div>
 </section>
 
-<!-- 5. ANTES E DEPOIS -->
+<!-- 5. PRIMA E DOPO -->
 <section>
   <div class="wrap">
-    <h2>Dalla ricerca sparsa <em>alla scheda pronta</em></h2>
-    <p class="lead">Un confronto tra due modi di consultare il materiale durante il lavoro.</p>
-    <div class="ba">
-      <div class="pre">
-        <h3>Prima</h3>
-        <ul>
-          <li>Figure e appunti sparsi tra libri, PDF e screenshot</li>
-          <li>Cerchi il punto mentre il cliente aspetta</li>
-          <li>Dubbi su sequenza, tempi e su quando NON applicare</li>
-          <li>Spieghi a voce, senza niente da mostrare</li>
-        </ul>
-      </div>
-      <div class="post">
-        <h3>Con l'Atlante</h3>
-        <ul>
-          <li>100 schede visive in un unico file, per regione e per disturbo</li>
-          <li>Figura con coppette numerate e tabella dei punti</li>
-          <li>Sequenza, tecnica, tempi e precauzioni nello stesso schema</li>
-          <li>Una scheda da aprire sul telefono o da stampare e mostrare al cliente</li>
-        </ul>
-      </div>
+    <h2>Il tuo lavoro, <em>prima e dopo</em> l'Atlante</h2>
+    <div class="vs">
+      <div class="no"><h3>SENZA L'ATLANTE</h3><ul>
+        <li>Libri, appunti e PDF sparsi.</li>
+        <li>Tempo perso a cercare informazioni.</li>
+        <li>Difficoltà nel ritrovare la scheda giusta.</li>
+        <li>Informazioni distribuite tra più materiali.</li>
+        <li>Nessun riferimento visivo organizzato per disturbo.</li>
+      </ul></div>
+      <div class="yes"><h3>CON L'ATLANTE</h3><ul>
+        <li>Schede visive nello stesso formato.</li>
+        <li>Consultazione rapida per disturbo e regione.</li>
+        <li>Informazioni raccolte in un unico materiale.</li>
+        <li>Posizione, sequenza, tecnica e precauzioni da consultare.</li>
+        <li>Materiale disponibile sul telefono o in formato stampato.</li>
+      </ul></div>
     </div>
-    <p class="hint dk" style="margin-top:12px">Il confronto riguarda l'organizzazione del materiale, non i risultati sul cliente.</p>
   </div>
 </section>
 
-<!-- 6. MECANISMO -->
+<!-- 6. MECCANISMO 3 PASSI -->
 <section class="soft">
   <div class="wrap">
-    <h2><em>CERCA</em> → <em>APRI</em> → <em>CONSULTA</em></h2>
-    <p class="lead">Dal disturbo alla coppetta giusta, in pochi secondi. La struttura è la stessa in tutte le 100 schede: la impari una volta e la ritrovi sempre.</p>
-    <div class="steps" id="steps"></div>
+    <h2>Trova la scheda che cerchi <em>in 3 semplici passaggi</em></h2>
+    <div class="how">
+      <div class="pass">
+        <button class="shot" type="button" data-full="./assets/scheda-12.webp" aria-label="Ingrandisci: mappa del corpo e regioni"><img src="./assets/scheda-12.webp" alt="Scheda mappa del corpo con le regioni e le schede corrispondenti" width="1000" height="1414" loading="lazy" decoding="async"></button>
+        <div><p class="n"><svg viewBox="0 0 32 32" fill="none" stroke="#0e7490" stroke-width="2.4" stroke-linecap="round"><circle cx="14" cy="14" r="9"/><path d="m21 21 7 7"/></svg><b>01</b> CERCA</p><p>Individua il disturbo o la regione del corpo attraverso l'indice organizzato.</p></div>
+      </div>
+      <div class="pass">
+        <button class="shot" type="button" data-full="./assets/scheda-04.webp" aria-label="Ingrandisci: scheda cervicalgia"><img src="./assets/scheda-04.webp" alt="Scheda 04: cervicalgia" width="1000" height="1414" loading="lazy" decoding="async"></button>
+        <div><p class="n"><svg viewBox="0 0 32 32" fill="none" stroke="#0e7490" stroke-width="2.4" stroke-linejoin="round"><path d="M7 4h12l6 6v18H7Z"/><path d="M19 4v6h6M11 17h10M11 22h7" stroke-linecap="round"/></svg><b>02</b> APRI</p><p>Seleziona la scheda visiva corrispondente.</p></div>
+      </div>
+      <div class="pass">
+        <button class="shot" type="button" data-full="./assets/uso-01.webp" aria-label="Ingrandisci: consultazione sul telefono"><img src="./assets/uso-01.webp" alt="Una professionista consulta una scheda sul telefono accanto al lettino" width="900" height="1125" loading="lazy" decoding="async"></button>
+        <div><p class="n"><svg viewBox="0 0 32 32" fill="none" stroke="#0e7490" stroke-width="2.4" stroke-linecap="round"><path d="M2 16s5-9 14-9 14 9 14 9-5 9-14 9S2 16 2 16Z"/><circle cx="16" cy="16" r="4" fill="#ffc94d"/></svg><b>03</b> CONSULTA</p><p>Visualizza le informazioni, la posizione delle coppette, la sequenza, la tecnica e le precauzioni.</p></div>
+      </div>
+    </div>
+    <p class="answer">Meno tempo a cercare informazioni. Più tempo da dedicare al tuo lavoro.</p>
   </div>
 </section>
 
-<!-- 7. USO NA PRATICA -->
+<!-- 7. USO REALE -->
 <section id="uso">
   <div class="wrap">
     <h2>Nel tuo lavoro, <em>ogni giorno</em></h2>
-    <p class="lead">Sul tablet accanto al lettino, stampata in A4 o sul telefono: la scheda è sempre lì, sotto gli occhi, mentre lavori.</p>
+    <p class="lead">In studio, in palestra o a domicilio: porta l'Atlante sempre con te e consultalo nel formato che preferisci.</p>
   </div>
   <div class="carr">
     <div class="rail" id="rail2"></div>
@@ -318,198 +383,182 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
     <button class="seta prox" type="button" aria-label="Foto successiva">›</button>
   </div>
   <div class="dots" id="dots2" aria-hidden="true"></div>
-  <p class="hint dk">Tocca una foto per ingrandirla. Le foto illustrano l'uso del materiale.</p>
-  <div class="wrap"><a class="btn go" href="#preco">Voglio l'Atlante</a></div>
+  <p class="note">Tocca una foto per ingrandirla. Immagini illustrative dell'utilizzo del materiale.</p>
+  <div class="wrap"><a class="btn go" href="#preco">Voglio il mio Atlante</a></div>
 </section>
 
-<!-- 8. CATEGORIAS E DISTURBIOS -->
-<section class="soft">
+<!-- 8. CATEGORIE -->
+<section class="soft" id="categorie">
   <div class="wrap">
-    <h2>Otto categorie, <em>riconoscibili a colpo d'occhio</em></h2>
-    <p class="lead">Le schede sono organizzate per regione del corpo e per disturbo, con un colore per ogni categoria.</p>
+    <h2>Un atlante organizzato per <em>disturbi e regioni del corpo</em></h2>
+    <p class="lead">Trova il materiale relativo alle condizioni e alle situazioni che incontri nella tua attività professionale.</p>
+    <!-- Exemplos abaixo = titulos reais das schede ja produzidas. Ao fechar o blueprint das 100 schede, completar com os demais disturbos. -->
     <div class="cats">
-      <div class="cat" style="--c:#0e7490"><b>Schiena e zona lombare</b><span>Lombalgia, dolore tra le scapole, dorsalgia</span></div>
-      <div class="cat" style="--c:#7c3aed"><b>Collo, trapezio e spalle</b><span>Cervicalgia, trapezio, spalla</span></div>
-      <div class="cat" style="--c:#d97706"><b>Anca e glutei</b><span>Glutei, anca, sciatalgia</span></div>
-      <div class="cat" style="--c:#16a34a"><b>Gambe e piedi</b><span>Bandelletta, polpaccio, ginocchio</span></div>
-      <div class="cat" style="--c:#2563eb"><b>Braccia e avambracci</b><span>Bicipite, avambraccio</span></div>
-      <div class="cat" style="--c:#e0533d"><b>Sport e recupero muscolare</b><span>Corridori, ciclisti, dopo l'allenamento</span></div>
-      <div class="cat" style="--c:#64748b"><b>Altri disturbi e condizioni</b><span>Altre condizioni da consultare per regione</span></div>
-      <div class="cat" style="--c:#b91c1c"><b>Precauzioni e sicurezza</b><span>Controindicazioni, segni sulla pelle, quando non applicare</span></div>
+      <div class="cat"><button class="shot" type="button" data-full="./assets/scheda-01.webp" aria-label="Ingrandisci: lombalgia aspecifica"><img src="./assets/scheda-01.webp" alt="Scheda lombalgia aspecifica" width="1000" height="1414" loading="lazy" decoding="async"></button><div><h3>Schiena e zona lombare</h3><ul><li>Lombalgia</li><li>Dolore tra le scapole</li><li>Tensione dorsale</li></ul></div></div>
+      <div class="cat"><button class="shot" type="button" data-full="./assets/scheda-02.webp" aria-label="Ingrandisci: tensione del trapezio superiore"><img src="./assets/scheda-02.webp" alt="Scheda tensione del trapezio superiore" width="1000" height="1414" loading="lazy" decoding="async"></button><div><h3>Collo, trapezio e spalle</h3><ul><li>Cervicalgia</li><li>Tensione del trapezio</li><li>Dolore alla spalla</li></ul></div></div>
+      <div class="cat"><button class="shot" type="button" data-full="./assets/scheda-08.webp" aria-label="Ingrandisci: contrattura dei glutei"><img src="./assets/scheda-08.webp" alt="Scheda contrattura dei glutei" width="794" height="1123" loading="lazy" decoding="async"></button><div><h3>Anca e glutei</h3><ul><li>Contrattura dei glutei</li><li>Dolore ai glutei e alla coscia posteriore</li></ul></div></div>
+      <div class="cat"><button class="shot" type="button" data-full="./assets/scheda-09.webp" aria-label="Ingrandisci: tensione del polpaccio"><img src="./assets/scheda-09.webp" alt="Scheda tensione del polpaccio" width="1000" height="1414" loading="lazy" decoding="async"></button><div><h3>Gambe e piedi</h3><ul><li>Tensione del polpaccio</li><li>Tensione del quadricipite</li><li>Bandelletta ileotibiale tesa</li></ul></div></div>
+      <div class="cat"><button class="shot" type="button" data-full="./assets/scheda-11.webp" aria-label="Ingrandisci: tensione dell'avambraccio"><img src="./assets/scheda-11.webp" alt="Scheda tensione dell'avambraccio (estensori)" width="794" height="1123" loading="lazy" decoding="async"></button><div><h3>Braccia e avambracci</h3><ul><li>Tensione dell'avambraccio</li><li>Movimenti ripetuti e presa</li></ul></div></div>
+      <div class="cat"><button class="shot" type="button" data-full="./assets/scheda-03.webp" aria-label="Ingrandisci: bandelletta ileotibiale tesa"><img src="./assets/scheda-03.webp" alt="Scheda bandelletta ileotibiale tesa" width="794" height="1123" loading="lazy" decoding="async"></button><div><h3>Sport e recupero muscolare</h3><ul><li>Affaticamento muscolare</li><li>Contratture muscolari</li><li>Tensioni frequenti nei corridori</li></ul></div></div>
+      <div class="cat"><button class="shot" type="button" data-full="./assets/scheda-12.webp" aria-label="Ingrandisci: mappa del corpo"><img src="./assets/scheda-12.webp" alt="Scheda mappa del corpo: le regioni" width="1000" height="1414" loading="lazy" decoding="async"></button><div><h3>Altri disturbi e condizioni</h3><ul><li>Mappa delle regioni</li><li>Protocolli di seduta</li><li>Altri disturbi contemplati nelle schede</li></ul></div></div>
+      <div class="cat"><button class="shot" type="button" data-full="./assets/scheda-07.webp" aria-label="Ingrandisci: dolore alla spalla"><img src="./assets/scheda-07.webp" alt="Scheda dolore alla spalla (muscolare)" width="1000" height="1414" loading="lazy" decoding="async"></button><div><h3>Precauzioni e sicurezza</h3><ul><li>Controindicazioni</li><li>Segnali da non ignorare</li><li>Quando inviare a un professionista sanitario</li></ul></div></div>
     </div>
-    <p class="hint dk" style="margin-top:12px">Esempi per categoria. L'elenco completo delle schede è nell'indice.</p>
+    <p class="disclaim">Le schede riguardano disturbi e condizioni specifiche, non solo mappe anatomiche generiche. Sono temi di consultazione professionale: non costituiscono diagnosi, non promettono guarigioni e non sostituiscono la valutazione di un professionista sanitario.</p>
   </div>
 </section>
 
-<!-- 9. ESTRUTURA DAS FICHAS -->
+<!-- 9. STRUTTURA DELLE SCHEDE -->
 <section>
   <div class="wrap">
-    <h2>Sempre la stessa struttura, <em>in ogni scheda</em></h2>
-    <p class="lead">Sei blocchi fissi, nello stesso posto. Trovi subito quello che ti serve.</p>
-    <div class="six">
-      <div class="card"><small>1 · DISTURBO</small><h3>Disturbo e contesto</h3><p>Il disturbo e la situazione in cui la scheda ha senso, con un invito alla valutazione già fatta.</p></div>
-      <div class="card"><small>2 · PUNTI</small><h3>Punti principali e riferimenti visivi</h3><p>Le coppette numerate e colorate sulla figura del corpo, con zona o punto di riferimento.</p></div>
-      <div class="card"><small>3 · DOVE</small><h3>Localizzazione anatomica</h3><p>Come trovare ogni punto partendo da riferimenti ossei (per esempio C7 o la cresta iliaca) e dalle misure in cun.</p></div>
-      <div class="card"><small>4 · ORDINE</small><h3>Sequenza di applicazione</h3><p>L'ordine in cui applicare le coppette, passo dopo passo.</p></div>
-      <div class="card"><small>5 · TECNICA</small><h3>Tecnica e tempi</h3><p>Fissa, scorrevole o flash, con pressione, durata, frequenza e numero di sedute indicativo.</p></div>
-      <div class="card"><small>6 · ATTENZIONE</small><h3>Precauzioni e controindicazioni</h3><p>Controindicazioni, segnali da non ignorare e quando inviare il cliente a un professionista sanitario.</p></div>
+    <h2>Tutte le schede seguono <em>la stessa struttura</em></h2>
+    <p class="lead">Impari a consultare una scheda e ritrovi le informazioni nello stesso ordine in tutto l'Atlante.</p>
+    <div class="anat">
+      <div class="fig">
+        <button class="shot" type="button" data-full="./assets/scheda-01.webp" aria-label="Ingrandisci la scheda di esempio: lombalgia aspecifica"><img src="./assets/scheda-01.webp" alt="Scheda di esempio con i sei blocchi numerati" width="1000" height="1414" loading="lazy" decoding="async"></button>
+        <span class="mk" style="left:6%;top:12%">1</span>
+        <span class="mk" style="left:39%;top:12%">2</span>
+        <span class="mk" style="left:72%;top:12%">3</span>
+        <span class="mk" style="left:6%;top:81%">4</span>
+        <span class="mk" style="left:39%;top:81%">5</span>
+        <span class="mk" style="left:72%;top:81%">6</span>
+      </div>
+      <div class="six">
+        <div><i>1</i><span><h3>Disturbo e contesto</h3><p>Il disturbo, la zona interessata e la situazione in cui consultare la scheda.</p></span></div>
+        <div><i>2</i><span><h3>Punti principali e riferimenti visivi</h3><p>Le coppette numerate e colorate sulla figura anatomica.</p></span></div>
+        <div><i>3</i><span><h3>Localizzazione anatomica</h3><p>Come individuare ogni punto a partire da riferimenti ossei e misure.</p></span></div>
+        <div><i>4</i><span><h3>Sequenza di applicazione</h3><p>L'ordine in cui applicare le coppette, passo dopo passo.</p></span></div>
+        <div><i>5</i><span><h3>Tecnica e tempi</h3><p>Fissa, scorrevole o flash, con pressione, durata e frequenza indicative.</p></span></div>
+        <div><i>6</i><span><h3>Precauzioni e controindicazioni</h3><p>Quando non applicare, segnali da non ignorare e quando inviare il cliente a un professionista sanitario.</p></span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- 10. SEGUNDA GALERIA -->
+<!-- 10. SECONDA GALLERIA -->
 <section class="dark">
   <div class="wrap">
-    <h2>Altre schede, <em>dall'interno</em></h2>
-    <p class="lead">Disturbi, protocolli di seduta e guide: altri esempi del contenuto dell'Atlante.</p>
+    <h2>Scopri altri esempi delle schede <em>incluse nell'Atlante</em></h2>
+    <div class="grid4" id="grid2"></div>
+    <p class="hint" style="margin-top:14px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg>Tocca una scheda per ingrandirla.</p>
+    <a class="btn go" href="#preco">Voglio accedere a tutte le schede</a>
   </div>
-  <div class="carr">
-    <div class="rail" id="rail3"></div>
-    <button class="seta ant" type="button" aria-label="Scheda precedente">‹</button>
-    <button class="seta prox" type="button" aria-label="Scheda successiva">›</button>
-  </div>
-  <p class="hint">Tocca una scheda per vederla in grande.</p>
-  <div class="wrap"><a class="btn go" href="#preco">Voglio l'Atlante</a></div>
 </section>
 
-<!-- 11. TUDO O QUE RECEBE -->
+<!-- 11. TUTTO QUELLO CHE RICEVI -->
 <section class="soft">
   <div class="wrap">
-    <h2>Tutto quello che <em>ricevi</em></h2>
-    <div class="box" style="box-shadow:0 14px 38px rgba(11,59,79,.18);border:1px solid #dfeaee">
+    <h2>Tutto quello che ricevi <em>con il tuo Atlante</em></h2>
+    <div class="box">
       <span class="pill">⚡ Accesso immediato</span>
-      <img src="./assets/mockup-atlante-v2.webp" width="1200" height="944" alt="Copertina dell'Atlante Visivo della Coppettazione" loading="lazy">
+      <img src="./assets/mockup-atlante-v2.webp" width="1200" height="944" alt="Copertina dell'Atlante Visivo della Coppettazione con alcune schede" loading="lazy" decoding="async">
       <h3>Atlante Visivo della Coppettazione</h3>
-      <ul class="list">
-        <li><b>100 schede visive</b> per disturbi e regioni del corpo</li>
-        <li>Otto categorie, riconoscibili dai colori</li>
-        <li><b>Indice interattivo</b> con link cliccabili: apri la scheda con un tocco</li>
-        <li>Su ogni scheda: figura con coppette numerate, tabella punto / localizzazione, sequenza, tecnica e tempi, precauzioni</li>
-        <li>Tecniche: <b>fissa, scorrevole e flash</b> (coppettazione secca)</li>
-        <li>PDF A4 in alta risoluzione, per stampare</li>
-        <li>Versione ottimizzata per la consultazione sul telefono</li>
-        <li>Schede numerate e standardizzate. File tuoi per sempre.</li>
+      <!-- Indice interativo e versao otimizada para celular: adicionar aqui SOMENTE quando estiverem produzidos. -->
+      <ul class="list two">
+        <li><b>100 schede visive</b> di consultazione.</li>
+        <li>Contenuti organizzati per disturbo, condizione e regione del corpo.</li>
+        <li>Illustrazioni anatomiche e riferimenti visivi.</li>
+        <li>Informazioni strutturate e facili da ritrovare.</li>
+        <li>Tecniche, sequenze, tempi e precauzioni.</li>
+        <li>Indice di consultazione per disturbo e regione.</li>
+        <li>PDF in alta risoluzione.</li>
+        <li>Formato A4 stampabile.</li>
+        <li>Consultazione su telefono, tablet e computer.</li>
+        <li>Download immediato.</li>
+        <li>Nessun abbonamento.</li>
       </ul>
     </div>
   </div>
 </section>
 
 <!-- 12. BONUS -->
-<section>
+<section class="dark">
   <div class="wrap">
-    <h2>6 bonus per il lavoro quotidiano, <em>inclusi nel Completo</em></h2>
-    <p class="lead">Moduli, cartoncini, guide e poster pronti da usare, senza costi in più.</p>
-    <div class="cards c3 bon">
-      <div class="card"><div class="cover tile"><b>BONUS 01</b><span>📋</span></div><h3><span>BONUS 01 –</span> Kit Accoglienza e Monitoraggio del Cliente</h3><p>Moduli stampabili per accoglienza, organizzazione e follow-up dei clienti, con modello di consenso adattabile.</p><span class="incl">Incluso nel Completo</span></div>
-      <div class="card"><div class="cover tile"><b>BONUS 02</b><span>🗂️</span></div><h3><span>BONUS 02 –</span> 20 Carte Tascabili di Coppettazione</h3><p>20 cartoncini visivi compatti, pronti da stampare e plastificare, per la consultazione rapida.</p><span class="incl">Incluso nel Completo</span></div>
-      <div class="card"><div class="cover tile"><b>BONUS 03</b><span>📖</span></div><h3><span>BONUS 03 –</span> Guida Illustrata alle Tecniche di Coppettazione</h3><p>Riferimento illustrato su tecniche, materiali, differenze e precauzioni della coppettazione.</p><span class="incl">Incluso nel Completo</span></div>
-      <div class="card"><div class="cover tile"><b>BONUS 04</b><span>✅</span></div><h3><span>BONUS 04 –</span> Manuale di Sicurezza e Checklist della Seduta</h3><p>Organizzazione, igiene, preparazione, controindicazioni, segnali di allarme e checklist della seduta.</p><span class="incl">Incluso nel Completo</span></div>
-      <div class="card"><div class="cover tile"><b>BONUS 05</b><span>🤝</span></div><h3><span>BONUS 05 –</span> Kit Informativo da Consegnare al Cliente</h3><p>Fogli stampabili da dare al cliente: che cos'è la tecnica, cosa aspettarsi e quali cure seguire.</p><span class="incl">Incluso nel Completo</span></div>
-      <div class="card"><div class="cover tile"><b>BONUS 06</b><span>🖼️</span></div><h3><span>BONUS 06 –</span> Kit Poster Anatomici A3</h3><p>Tre poster anatomici in formato A3, da stampare e appendere nel tuo spazio di lavoro.</p><span class="incl">Incluso nel Completo</span></div>
-    </div>
-    <div class="allin"><b>Tutti i 6 bonus inclusi nel Completo</b><p>Nessun costo aggiuntivo.</p></div>
+    <p class="pre">E non è tutto...</p>
+    <h2 style="margin-top:6px">Ricevi anche <em>6 bonus professionali</em> senza costi aggiuntivi</h2>
+    <p class="lead">Completa il tuo Atlante con materiali pratici da utilizzare nella tua attività quotidiana.</p>
+    <div class="bon" id="bonus"></div>
   </div>
 </section>
 
 <div class="strip">
   <div class="wrap">
-    <b>100 schede visive + 6 bonus</b>
-    <p>Pronti da usare in studio, in palestra o a domicilio. Meno tempo a cercare, più tempo con il cliente.</p>
+    <b>100 schede visive + 6 bonus professionali</b>
+    <p>Un unico kit digitale per organizzare la consultazione, la preparazione e il tuo materiale di lavoro.</p>
+    <a class="btn go" href="#preco">Voglio l'Atlante completo</a>
   </div>
 </div>
 
-<!-- 12b. PARA QUEM -->
-<section class="soft">
-  <div class="wrap">
-    <h2>È <em>per te</em>?</h2>
-    <div class="fit">
-      <div class="yes"><h3>È ideale per te se</h3><ul>
-        <li>Sei massaggiatore, massofisioterapista, fisioterapista o operatore del benessere, e usi (o vuoi usare) le coppette nel rispetto delle competenze della tua professione.</li>
-        <li>Vuoi un unico materiale ordinato invece di cercare figure tra libri e appunti.</li>
-        <li>Vuoi sapere subito punto, sequenza, tempo e precauzioni prima di applicare.</li>
-        <li>Vuoi un foglio da mostrare o consegnare al cliente.</li>
-      </ul></div>
-      <div class="no"><h3>Non è per te se</h3><ul>
-        <li>Cerchi un corso o un titolo riconosciuto. Questo è materiale di consultazione.</li>
-        <li>Cerchi la tecnica a fuoco. L'atlante tratta la coppettazione secca.</li>
-        <li>Vuoi un libro cartaceo spedito a casa. Tutto è in formato digitale (PDF).</li>
-      </ul></div>
-    </div>
-  </div>
-</section>
-
-<!-- 13. PLANOS -->
+<!-- 13. PIANI -->
 <section class="dark" id="preco">
   <div class="wrap">
     <h2>Scegli il tuo <em>Atlante</em></h2>
-    <p class="lead">Pagamento unico. Usa i file quanto vuoi e stampa quando serve.</p>
+    <p class="lead">Un solo pagamento. Nessun abbonamento. Accesso immediato ai tuoi materiali digitali.</p>
     <div class="plans">
       <div class="plan" id="piano-base">
         <h3>Pacchetto Base</h3>
         <p class="price">7 €</p>
         <p class="once">Pagamento unico · Nessun abbonamento</p>
         <ul class="list">
-          <li><b>100 schede visive</b> per disturbi e regioni del corpo</li>
-          <li>Indice organizzato e interattivo</li>
-          <li>Sequenza, tecnica, tempi e precauzioni su ogni scheda</li>
-          <li>PDF A4 in alta risoluzione e versione per telefono</li>
-          <li>Download immediato via e-mail</li>
-          <li class="off">Nessun bonus</li>
+          <li>100 schede visive di coppettazione.</li>
+          <li>Contenuti organizzati per disturbo e regione.</li>
+          <li>Illustrazioni e riferimenti visivi.</li>
+          <li>Formato PDF stampabile in A4.</li>
+          <li>Accesso immediato.</li>
+          <li>Nessun abbonamento.</li>
+          <li class="off">I 6 bonus non sono inclusi</li>
         </ul>
-        <a class="btn alt" href="#preco" id="btn-base" data-checkout="basic">Scelgo il Base per 7 €</a>
-        <p class="secure">Pagamento sicuro · Accesso via e-mail</p>
+        <a class="btn lite" href="#preco" id="btn-base" data-checkout="basic">Scegli il Base — 7&nbsp;€</a>
+        <p class="secure">Pagamento sicuro · Garanzia di 14 giorni</p>
       </div>
       <div class="plan best" id="plano">
-        <span class="tag">IL PIÙ SCELTO</span>
+        <span class="tag">MIGLIOR RAPPORTO QUALITÀ-PREZZO</span>
         <h3>Pacchetto Completo</h3>
-        <img class="pimg" src="./assets/mockup-pack.webp" width="1100" height="1100" alt="L'Atlante con i sei bonus" loading="lazy">
+        <img class="pimg" src="./assets/mockup-pack.webp" width="1100" height="1100" alt="L'Atlante con i sei bonus professionali" loading="lazy" decoding="async">
         <p class="price">17 €</p>
         <p class="once">Pagamento unico · Nessun abbonamento</p>
         <ul class="list">
-          <li><b>Tutto il Pacchetto Base</b>: 100 schede visive, indice interattivo, PDF A4 e versione per telefono</li>
-          <li class="bonus">I 6 bonus professionali, inclusi
-            <ul>
-              <li>Kit Accoglienza e Monitoraggio del Cliente</li>
-              <li>20 Carte Tascabili di Coppettazione</li>
-              <li>Guida Illustrata alle Tecniche di Coppettazione</li>
-              <li>Manuale di Sicurezza e Checklist della Seduta</li>
-              <li>Kit Informativo da Consegnare al Cliente</li>
-              <li>Kit Poster Anatomici A3</li>
-            </ul>
-          </li>
-          <li>Download immediato via e-mail</li>
+          <li><b>Tutto il contenuto del Pacchetto Base.</b></li>
+          <li class="bonus">Bonus 1 — Kit Accoglienza e Monitoraggio del Cliente.</li>
+          <li class="bonus">Bonus 2 — 20 Carte Tascabili di Coppettazione.</li>
+          <li class="bonus">Bonus 3 — Guida Illustrata alle Tecniche di Coppettazione.</li>
+          <li class="bonus">Bonus 4 — Manuale di Sicurezza e Checklist.</li>
+          <li class="bonus">Bonus 5 — Kit Informativo per il Cliente.</li>
+          <li class="bonus">Bonus 6 — Kit Poster Anatomici A3.</li>
+          <li>Accesso immediato.</li>
+          <li>Pagamento unico.</li>
+          <li>Nessun abbonamento.</li>
         </ul>
-        <a class="btn go" href="#preco" data-checkout="complete">Voglio il Completo per 17 €</a>
-        <p class="miniguar">✓ Garanzia di 14 giorni</p>
-        <p class="secure">Pagamento sicuro · Accesso via e-mail</p>
+        <a class="btn go" href="#preco" data-checkout="complete">Voglio il Completo — 17&nbsp;€</a>
+        <p class="secure">Pagamento sicuro · Garanzia di 14 giorni</p>
       </div>
     </div>
     <p class="vat">Prezzi IVA inclusa dove applicabile. Prodotto digitale, nessuna spedizione.</p>
   </div>
 </section>
 
-<!-- 14. GARANTIA -->
+<!-- 14. GARANZIA -->
 <section>
   <div class="wrap">
     <div class="guar">
-      <svg class="seal" viewBox="0 0 160 160" role="img" aria-label="Garanzia di 14 giorni"><circle cx="80" cy="80" r="74" fill="#fff6dc" stroke="#ffc94d" stroke-width="6"/><circle cx="80" cy="80" r="60" fill="none" stroke="#e0b53a" stroke-width="2" stroke-dasharray="3 5"/><text x="80" y="82" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="46" fill="#1f2a44">14</text><text x="80" y="104" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="15" fill="#1f2a44">GIORNI</text><text x="80" y="124" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-weight="700" font-size="10" fill="#5b6779" letter-spacing="1">SODDISFATTI</text></svg>
-      <h2>Garanzia di 14 giorni</h2>
-      <p>Se l'Atlante non fa per te, scrivici entro 14 giorni dall'acquisto e ti rimborsiamo.</p>
+      <svg class="seal" viewBox="0 0 160 160" role="img" aria-label="Garanzia 14 giorni"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd76e"/><stop offset="1" stop-color="#c8921f"/></linearGradient><path id="arc" d="M80 80m-52 0a52 52 0 1 1 104 0"/></defs><circle cx="80" cy="80" r="76" fill="url(#gg)"/><circle cx="80" cy="80" r="66" fill="#0b3b4f"/><circle cx="80" cy="80" r="60" fill="none" stroke="#ffc94d" stroke-width="1.5" stroke-dasharray="3 4"/><text font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="12" fill="#ffc94d" letter-spacing="3"><textPath href="#arc" startOffset="50%" text-anchor="middle">GARANZIA</textPath></text><text x="80" y="96" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="46" fill="#fff">14</text><text x="80" y="118" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="13" fill="#ffc94d" letter-spacing="2">GIORNI</text></svg>
+      <h2>Acquista in tranquillità: <em>garanzia di 14 giorni</em></h2>
+      <p>Hai 14 giorni dall'acquisto per valutare il materiale. Se l'Atlante non soddisfa le tue aspettative, scrivici entro questo periodo e ti rimborsiamo.</p>
+      <ul class="trust"><li>Pagamento sicuro</li><li>Prodotto digitale</li><li>Accesso immediato</li></ul>
     </div>
   </div>
 </section>
 
-<!-- 15. COME FUNZIONA L'ACCESSO -->
+<!-- 15. ACCESSO -->
 <section class="soft">
   <div class="wrap">
-    <h2>Come ricevi e <em>usi l'Atlante</em></h2>
-    <p class="lead">Nessuna spedizione: tutto è digitale e disponibile subito dopo il pagamento.</p>
-    <div class="cards acc">
-      <div class="card"><small>1</small><h3>Acquisti</h3><p>Scegli il pacchetto e paga in modo sicuro, una sola volta.</p></div>
-      <div class="card"><small>2</small><h3>Ricevi l'e-mail</h3><p>Appena il pagamento è confermato arriva il link per il download. Controlla anche la cartella spam.</p></div>
-      <div class="card"><small>3</small><h3>Scarichi i PDF</h3><p>L'Atlante e, con il Completo, anche i 6 bonus. I file restano tuoi.</p></div>
-      <div class="card"><small>4</small><h3>Consulti o stampi</h3><p>Apri le schede dall'indice sul telefono, sul tablet o sul computer, oppure stampale in A4.</p></div>
+    <h2>Come ricevi <em>il tuo Atlante</em>?</h2>
+    <div class="acc">
+      <div><svg viewBox="0 0 40 40" fill="none" stroke="#0e7490" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="32" height="22" rx="3"/><path d="M4 16h32M10 25h7"/><circle cx="31" cy="31" r="6" fill="#ffc94d" stroke="#0e7490"/><path d="m28.5 31 1.8 1.8 3.2-3.4"/></svg><h3>1. Completa l'acquisto</h3><p>Effettua il pagamento attraverso il checkout sicuro.</p></div>
+      <div><svg viewBox="0 0 40 40" fill="none" stroke="#0e7490" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9" width="32" height="23" rx="3"/><path d="m5 11 15 11 15-11"/><circle cx="33" cy="9" r="4" fill="#ffc94d"/></svg><h3>2. Ricevi l'accesso via e-mail</h3><p>Dopo la conferma del pagamento riceverai le istruzioni per accedere al materiale.</p></div>
+      <div><svg viewBox="0 0 40 40" fill="none" stroke="#0e7490" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5v18m-7-7 7 7 7-7"/><path d="M10 26H6v9h28v-9h-4" /><rect x="12" y="29" width="16" height="6" fill="#ffc94d"/></svg><h3>3. Scarica e stampa</h3><p>Salva le schede sul telefono, sul tablet o sul computer, oppure stampale in formato A4.</p></div>
+      <div><svg viewBox="0 0 40 40" fill="none" stroke="#0e7490" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="3" width="18" height="34" rx="3"/><path d="M17 32h6"/><rect x="15" y="8" width="10" height="13" rx="1" fill="#ffc94d"/></svg><h3>4. Consulta il tuo Atlante</h3><p>Organizza il materiale e portalo con te durante il tuo lavoro.</p></div>
     </div>
+    <p class="digi"><b>Prodotto 100% digitale:</b> ricevi file PDF da scaricare. Nessun prodotto fisico verrà spedito.</p>
   </div>
 </section>
 
@@ -518,31 +567,37 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
   <div class="wrap">
     <h2>Domande frequenti</h2>
     <div class="faq">
-      <details><summary>Cosa ricevo esattamente?</summary><p>100 schede visive in PDF A4 ad alta risoluzione, con una versione ottimizzata per il telefono e un indice interattivo, organizzate per regione del corpo e per disturbo. Con il Pacchetto Completo ricevi anche 6 bonus: Kit Accoglienza e Monitoraggio del Cliente, 20 Carte Tascabili, Guida Illustrata alle Tecniche, Manuale di Sicurezza e Checklist della Seduta, Kit Informativo da Consegnare al Cliente e Kit Poster Anatomici A3.</p></details>
-      <details><summary>Come trovo la scheda che mi serve?</summary><p>Dall'indice interattivo: scegli la regione del corpo o il disturbo e apri la scheda con un tocco. Le categorie hanno ciascuna il proprio colore.</p></details>
-      <details><summary>È solo un PDF?</summary><p>Sì, sono file PDF. Il valore sta nell'organizzazione: ogni scheda ha figura, tabella, sequenza, tecnica, tempi e precauzioni, sempre nello stesso schema. Li apri sul telefono o li stampi.</p></details>
-      <details><summary>Posso trovare queste informazioni gratis?</summary><p>In parte sì, sparse tra siti, libri e appunti. L'Atlante le riunisce in un'unica struttura ordinata, pensata per essere consultata in pochi secondi durante il lavoro.</p></details>
-      <details><summary>Quando ricevo l'accesso?</summary><p>Appena il pagamento è confermato ricevi un'e-mail con il link. Controlla anche la cartella spam.</p></details>
-      <details><summary>Mi arriva qualcosa a casa?</summary><p>No. L'Atlante è digitale. Ricevi file PDF da stampare o usare a schermo.</p></details>
+      <details><summary>Cosa ricevo esattamente?</summary><p>Con il Pacchetto Base ricevi l'Atlante Visivo della Coppettazione: 100 schede visive in PDF A4, organizzate per disturbo, condizione e regione del corpo, con indice di consultazione. Con il Pacchetto Completo ricevi anche i 6 bonus professionali.</p></details>
+      <details><summary>Quali disturbi e condizioni sono presenti nell'Atlante?</summary><p>L'Atlante raccoglie schede relative a diverse regioni del corpo, disturbi e condizioni di interesse per i professionisti che utilizzano la coppettazione. I contenuti sono organizzati per facilitare la consultazione delle informazioni pertinenti. Alcuni esempi: lombalgia aspecifica, cervicalgia, tensione del trapezio superiore, dolore tra le scapole, dolore alla spalla (muscolare), contrattura dei glutei, dolore ai glutei e alla coscia posteriore, bandelletta ileotibiale tesa, tensione del quadricipite, tensione del polpaccio e tensione dell'avambraccio.</p></details>
+      <details><summary>L'Atlante sostituisce un corso di coppettazione?</summary><p>No. È un materiale didattico e di consultazione, pensato per supportare lo studio e l'attività di professionisti adeguatamente formati.</p></details>
+      <details><summary>Riceverò un prodotto fisico?</summary><p>No. L'Atlante e i bonus sono materiali digitali da scaricare, consultare sui propri dispositivi o stampare.</p></details>
+      <details><summary>Posso utilizzare le schede durante il mio lavoro?</summary><p>Sì. Le schede sono organizzate per la consultazione professionale, nel rispetto delle competenze, della formazione e delle regole applicabili alla propria attività.</p></details>
+      <details><summary>Quando ricevo l'accesso?</summary><p>Subito dopo la conferma del pagamento ricevi un'e-mail con le istruzioni per accedere al materiale. Controlla anche la cartella spam.</p></details>
+      <details><summary>In che formato sono i materiali?</summary><p>Sono file PDF in alta risoluzione. Il valore sta nell'organizzazione: ogni scheda ha figura, tabella dei punti, sequenza, tecnica, tempi e precauzioni, sempre nello stesso schema. Puoi aprirli su telefono, tablet e computer.</p></details>
+      <details><summary>Posso stampare le schede?</summary><p>Sì. Le schede sono in formato A4, pronte da stampare con una normale stampante. I poster del Bonus 6 sono in formato A3.</p></details>
+      <details><summary>Devo pagare un abbonamento?</summary><p>No. È un pagamento unico: nessun abbonamento e nessun costo ricorrente. I file restano tuoi.</p></details>
+      <details><summary>Cosa contengono i bonus?</summary><p>Kit accoglienza e monitoraggio del cliente con modello di consenso da adattare, 20 carte tascabili di coppettazione, guida illustrata alle tecniche di coppettazione, manuale di sicurezza e checklist della seduta, kit informativo da consegnare al cliente e kit di tre poster anatomici A3. Sono inclusi solo nel Pacchetto Completo.</p></details>
+      <details><summary>Che differenza c'è tra il Pacchetto Base e il Pacchetto Completo?</summary><p>Il Base (7 €) contiene le 100 schede visive dell'Atlante. Il Completo (17 €) contiene le stesse 100 schede più i 6 bonus professionali. In entrambi i casi il pagamento è unico.</p></details>
+      <details><summary>Posso trovare queste informazioni gratis?</summary><p>In parte sì, sparse tra siti, libri e appunti. L'Atlante le riunisce in un'unica struttura ordinata, pensata per essere consultata rapidamente durante il lavoro.</p></details>
       <details><summary>Vale anche per la coppettazione a fuoco?</summary><p>No. L'Atlante tratta la coppettazione secca (con coppette a vuoto) con tecniche fissa, scorrevole e flash. Non insegna la tecnica a fuoco.</p></details>
-      <details><summary>Devo essere già esperto?</summary><p>Le schede sono materiale di consultazione per chi è formato in coppettazione o sta completando la propria formazione. Non sostituiscono un corso pratico.</p></details>
+      <details><summary>Devo essere già esperto?</summary><p>Le schede sono materiale di consultazione per chi già lavora con il corpo o con le coppette, o si sta formando. Non sostituiscono un corso pratico.</p></details>
       <details><summary>Questo materiale mi abilita a praticare?</summary><p>No. Non rilascia titoli né attestati. Verifica sempre cosa puoi praticare in base alla tua qualifica e alle regole che si applicano alla tua attività.</p></details>
-      <details><summary>Le schede promettono risultati?</summary><p>No. L'efficacia della coppettazione è oggetto di dibattito scientifico. Le schede descrivono disturbi e situazioni come materiale di consultazione, non promettono guarigioni né risultati clinici e non sostituiscono la valutazione di un professionista sanitario.</p></details>
-      <details><summary>Come funziona la garanzia?</summary><p>Scrivici entro 14 giorni dall'acquisto e ti rimborsiamo.</p></details>
+      <details><summary>Le schede promettono risultati?</summary><p>No. L'efficacia della coppettazione è oggetto di dibattito scientifico. Le schede sono uno strumento di consultazione e non promettono guarigioni né sostituiscono la valutazione di un professionista sanitario.</p></details>
+      <details><summary>Come funziona la garanzia di 14 giorni?</summary><p>Hai 14 giorni dall'acquisto per valutare il materiale. Se non soddisfa le tue aspettative, scrivici entro 14 giorni dall'acquisto e ti rimborsiamo.</p></details>
     </div>
   </div>
 </section>
 
-<!-- 17. CTA FINAL -->
-<section class="dark">
-  <div class="wrap" style="text-align:center">
-    <h2>Dal prossimo cliente, <em>la scheda è già sotto i tuoi occhi</em></h2>
-    <p class="lead">100 schede visive, indice interattivo e, con il Completo, 6 bonus professionali. Pagamento unico, garanzia di 14 giorni.</p>
-    <a class="btn go" href="#preco">Voglio l'Atlante</a>
+<!-- 17. CTA FINALE -->
+<section class="dark final">
+  <div class="wrap">
+    <h2>Il tuo Atlante visivo, <em>sempre a portata di mano</em></h2>
+    <p>100 schede visive organizzate per disturbi e regioni del corpo, da consultare sul telefono o da stampare in A4.</p>
+    <a class="btn go" href="#preco">Voglio il mio Atlante</a>
+    <ul class="ticks" style="color:#cfe4ea"><li>Download immediato</li><li>Pagamento unico</li><li>Garanzia di 14 giorni</li></ul>
   </div>
 </section>
 
-<!-- RODAPE LEGAL -->
 <footer>
   <div class="wrap">
     <b>Atlante Visivo della Coppettazione · 2026</b>
@@ -553,18 +608,22 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
   </div>
 </footer>
 
-<a class="btn go stk" id="stk" href="#preco" aria-hidden="true" tabindex="-1">Voglio l'Atlante · da 7 €</a>
+<a class="btn go stk" id="stk" href="#preco" aria-hidden="true" tabindex="-1">Voglio il mio Atlante · da 7 €</a>
 
-<dialog id="zoom"><img alt=""><button type="button">Chiudi</button></dialog>
+<dialog id="zoom" aria-label="Immagine ingrandita">
+  <div class="zi"><img alt=""></div>
+  <div class="zb"><button type="button" class="nv" data-z="-1" aria-label="Precedente">‹</button><button type="button" data-z="0">Chiudi</button><button type="button" class="nv" data-z="1" aria-label="Successiva">›</button></div>
+  <p class="zc"></p>
+</dialog>
 
 <dialog id="upsell">
   <div class="up">
     <span class="pill" style="margin-top:0">ASPETTA!</span>
     <h3>Passa al Completo a un prezzo speciale</h3>
-    <p>Le stesse 100 schede visive, più i 6 bonus: Kit Accoglienza, 20 Carte Tascabili, Guida alle Tecniche, Manuale di Sicurezza e Checklist, Kit Informativo per il Cliente e Kit Poster A3.</p>
+    <p>Le stesse 100 schede, più i 6 bonus professionali: kit accoglienza e monitoraggio del cliente, 20 carte tascabili, guida illustrata alle tecniche, manuale di sicurezza e checklist, kit informativo per il cliente e kit poster anatomici A3.</p>
     <p class="big">12,90 €</p>
     <p><s>17 €</s> · pagamento unico</p>
-    <a class="btn go" href="#preco" data-checkout="downsell">Sì, voglio il Completo a 12,90 €</a>
+    <a class="btn go" href="#preco" data-checkout="downsell">Sì, voglio il Completo a 12,90&nbsp;€</a>
     <a class="btn alt" href="#preco" data-checkout="basic">No grazie, continuo con il Base a 7 €</a>
   </div>
 </dialog>
@@ -573,6 +632,23 @@ dialog>button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);
 // Links da Hotmart (o Lucas cola aqui). Enquanto vazios, os botoes levam ao preco.
 // basic = Basico 7 EUR; complete = Completo 17 EUR; downsell = Completo 12,90 EUR (pop-up ao clicar no Basico).
 const CHECKOUT = { basic: "", complete: "", downsell: "" };
+
+// Barra superior: data de hoje no fuso de Roma (DD/MM/YYYY), atualiza sozinha a meia-noite italiana.
+(function(){
+  const el = document.getElementById("oggi");
+  if (!el) return;
+  const fmt = () => {
+    try {
+      const p = Object.fromEntries(new Intl.DateTimeFormat("it-IT", {timeZone: "Europe/Rome", day: "2-digit", month: "2-digit", year: "numeric"}).formatToParts(new Date()).map(x => [x.type, x.value]));
+      return p.day + "/" + p.month + "/" + p.year;
+    } catch (e) { return ""; }
+  };
+  const tick = () => { const d = fmt(); el.textContent = d ? ", " + d : ""; };
+  tick();
+  setInterval(tick, 30000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) tick(); });
+})();
+
 // Botao fixo no celular: aparece depois do topo e some quando os planos estao na tela.
 (function(){
   const stk = document.getElementById("stk"), alvo = document.getElementById("preco");
@@ -596,62 +672,69 @@ if (LEGAL.empresa || LEGAL.email) {
 }
 
 const P = "./assets/", EXT = ".webp";
-const schede = [
-  ["scheda-01", "Scheda: lombalgia aspecifica"],
-  ["scheda-02", "Scheda: tensione del trapezio superiore"],
-  ["scheda-03", "Scheda: bandelletta ileotibiale tesa"],
-  ["scheda-04", "Scheda: cervicalgia"],
-  ["scheda-05", "Scheda: dolore tra le scapole"],
-  ["scheda-06", "Scheda: sciatalgia"],
-  ["scheda-07", "Scheda: dolore alla spalla"],
-  ["scheda-08", "Scheda: contrattura dei glutei"],
-  ["scheda-09", "Scheda: dolore al polpaccio"],
-  ["scheda-10", "Scheda: dolore al ginocchio"],
-  ["scheda-11", "Scheda: tensione dell'avambraccio"],
-  ["scheda-12", "Scheda: mappa del corpo"]
+const LENS = '<span class="lens"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></span>';
+const DIM = { "scheda-03": [794, 1123], "scheda-05": [794, 1123], "scheda-08": [794, 1123], "scheda-10": [794, 1123], "scheda-11": [794, 1123] };
+const shot = (f, t) => { const [w, h] = DIM[f] || [1000, 1414];
+  return `<button class="shot" type="button" data-full="${P}${f}${EXT}" aria-label="Ingrandisci: ${t}"><img src="${P}${f}${EXT}" alt="${t}" width="${w}" height="${h}" loading="lazy" decoding="async">${LENS}</button>`; };
+
+// Galeria 1 (carrossel) e galeria 2 (grade) com schede diferentes.
+const schede1 = [
+  ["scheda-01", "Scheda 01: lombalgia aspecifica"],
+  ["scheda-02", "Scheda 02: tensione del trapezio superiore"],
+  ["scheda-04", "Scheda 04: cervicalgia"],
+  ["scheda-07", "Scheda 07: dolore alla spalla (muscolare)"]
 ];
-const shot = (f, t) => `<button class="shot" type="button" data-full="${P}${f}${EXT}" aria-label="Ingrandisci: ${t}"><img src="${P}${f}${EXT}" alt="${t}" width="420" height="594" loading="lazy" decoding="async"></button>`;
-document.getElementById("rail").innerHTML = schede.map(s => shot(...s)).join("");
+const schede2 = [
+  ["scheda-05", "Scheda 05: dolore tra le scapole"],
+  ["scheda-06", "Scheda 06: dolore ai glutei e alla coscia posteriore"],
+  ["scheda-03", "Scheda 03: bandelletta ileotibiale tesa"],
+  ["scheda-08", "Scheda 08: contrattura dei glutei"],
+  ["scheda-09", "Scheda 09: tensione del polpaccio"],
+  ["scheda-10", "Scheda 10: tensione del quadricipite"],
+  ["scheda-11", "Scheda 11: tensione dell'avambraccio (estensori)"],
+  ["scheda-12", "Scheda 12: mappa del corpo, le regioni"]
+];
+document.getElementById("rail").innerHTML = schede1.map(s => shot(...s)).join("");
+document.getElementById("dots1").innerHTML = schede1.map(() => "<i></i>").join("");
+document.getElementById("grid2").innerHTML = schede2.map(s => shot(...s)).join("");
 
 const usi = [
-  ["uso-01", "Sul telefono, accanto al lettino", "Una professionista consulta la scheda 01 sul telefono mentre applica le coppette"],
-  ["uso-02", "Stampata in A4, in mano", "Un fisioterapista legge la scheda 03 stampata mentre applica una coppetta"],
-  ["uso-03", "In cartella e su tablet", "Schede stampate in cartella e la mappa del corpo sul tablet, sul tavolo di lavoro"],
-  ["uso-04", "Per spiegare al cliente", "Un professionista mostra la mappa del corpo al cliente prima della seduta"],
-  ["uso-05", "Durante la seduta", "La scheda del protocollo schiena completa accanto al lettino durante la seduta"]
+  ["uso-01", "Sul telefono, accanto al lettino", "Una professionista consulta una scheda sul telefono mentre applica le coppette"],
+  ["uso-03", "Sul tablet e in cartella", "Schede stampate in cartella e la mappa del corpo sul tablet, sul tavolo di lavoro"],
+  ["uso-02", "Stampata in A4, in mano", "Un fisioterapista legge una scheda stampata mentre applica una coppetta"],
+  ["uso-04", "Per mostrare il materiale", "Un professionista mostra la mappa del corpo prima della seduta"],
+  ["uso-05", "Sempre in ordine nello spazio di lavoro", "Una scheda accanto al lettino durante la seduta"]
 ];
 document.getElementById("rail2").innerHTML = usi.map(([f, c, a]) =>
   `<button class="uso" type="button" data-full="./assets/${f}.webp" aria-label="Ingrandisci: ${c}"><img src="./assets/${f}.webp" alt="${a}" width="900" height="1125" loading="lazy" decoding="async"><span>${c}</span></button>`
 ).join("");
 document.getElementById("dots2").innerHTML = usi.map(() => "<i></i>").join("");
 
-const galleria = [
-  ["scheda-14", "Guida: le tecniche passo passo"],
-  ["scheda-20", "Scheda: dolore dorsale basso"],
-  ["scheda-27", "Protocollo: schiena completa rilassante"],
-  ["scheda-33", "Scheda: spalle alte da stress"],
-  ["scheda-22", "Scheda: tensione degli ischiocrurali"],
-  ["scheda-16", "Guida: i segni sulla pelle"],
-  ["scheda-40", "Scheda: lombalgia da ufficio"],
-  ["scheda-24", "Scheda: dolore laterale dell'anca"],
-  ["scheda-43", "Scheda: dolore sotto la scapola"],
-  ["scheda-57", "Protocollo: seduta express di 15 minuti"],
-  ["scheda-36", "Scheda: bicipite teso"],
-  ["scheda-50", "Scheda: quadricipite del ciclista"]
+// Bonus: "img" vazio = capa provisoria (sem imagem antiga que mostre titulo/conteudo errado).
+// Quando os 6 novos mockups chegarem, basta preencher "img" (700x990) e, se houver valor real, "valore" (ex.: "19 €").
+const ICO = {
+  kit: '<path d="M18 10h28v44H18Z"/><path d="M26 6h12v8H26ZM24 24h16M24 32h16M24 40h10"/>',
+  carte: '<rect x="10" y="16" width="26" height="36" rx="3" transform="rotate(-10 23 34)"/><rect x="26" y="12" width="26" height="36" rx="3"/><circle cx="39" cy="26" r="5"/>',
+  guida: '<path d="M8 14c8-3 16-3 24 2 8-5 16-5 24-2v36c-8-3-16-3-24 2-8-5-16-5-24-2Z"/><path d="M32 16v36"/>',
+  scudo: '<path d="M32 6 52 13v15c0 13-9 21-20 25-11-4-20-12-20-25V13Z"/><path d="m23 31 6 6 12-13"/>',
+  info: '<rect x="12" y="8" width="40" height="48" rx="4"/><circle cx="32" cy="20" r="2.5"/><path d="M32 28v16"/>',
+  poster: '<path d="M8 10h48M12 10v40h40V10"/><circle cx="32" cy="22" r="4"/><path d="M32 26v14m-7-10h14m-11 10-3 8m7-8 3 8"/>'
+};
+const BONUS = [
+  { n: "01", t: "Kit Accoglienza e Monitoraggio del Cliente", d: "Moduli stampabili per raccogliere le informazioni del cliente, organizzare le sedute e documentarne l'andamento, con un modello di consenso da adattare alla propria attività professionale.", img: "bonus-01", i: "kit", valore: "" },
+  { n: "02", t: "20 Carte Tascabili di Coppettazione", d: "20 carte visive compatte, pensate per essere stampate, plastificate e consultate rapidamente durante il lavoro quotidiano.", img: "", i: "carte", valore: "" },
+  { n: "03", t: "Guida Illustrata alle Tecniche di Coppettazione", d: "Una guida visiva per consultare le differenze tra le tecniche, i materiali utilizzati e le principali precauzioni.", img: "", i: "guida", valore: "" },
+  { n: "04", t: "Manuale di Sicurezza e Checklist della Seduta", d: "Un riferimento complementare per organizzare la preparazione, l'igiene, le verifiche e le precauzioni relative alla seduta.", img: "", i: "scudo", valore: "" },
+  { n: "05", t: "Kit Informativo da Consegnare al Cliente", d: "Materiali stampabili per spiegare al cliente cosa aspettarsi, come prepararsi e quali informazioni considerare dopo la seduta.", img: "bonus-05", i: "info", valore: "" },
+  { n: "06", t: "Kit Poster Anatomici A3", d: "Tre poster anatomici da stampare e tenere nello spazio di lavoro per una consultazione visiva delle principali regioni del corpo.", img: "", i: "poster", valore: "" }
 ];
-document.getElementById("rail3").innerHTML = galleria.map(s => shot(...s)).join("");
-
-const oggi = new Intl.DateTimeFormat("it-IT", {timeZone: "Europe/Rome", weekday: "long", day: "numeric", month: "long"}).format(new Date());
-document.getElementById("topbar").textContent = "Oggi, " + oggi + " · accesso immediato al PDF · garanzia di 14 giorni";
-
-const passi = [
-  ["scheda-12", "Cerca", "Trova la scheda", "Per regione del corpo o per disturbo, nell'indice organizzato per categorie colorate.", "Cerca"],
-  ["scheda-01", "Apri", "Aprila con un tocco", "L'indice interattivo porta dritto alla scheda che ti serve, sul telefono o sul computer.", "Apri"],
-  ["scheda-03", "Consulta", "Leggi punti, sequenza e tempi", "Figura con coppette numerate, tabella, sequenza, tecnica, tempi e precauzioni, sempre nello stesso schema.", "Consulta"]
-];
-document.getElementById("steps").innerHTML = passi.map(([f, typ, h, p, n], i) =>
-  `<div class="step"><button class="shot" type="button" data-full="${P}${f}${EXT}" aria-label="Ingrandisci: ${typ}"><img src="${P}${f}${EXT}" alt="${typ}" width="420" height="594" loading="lazy" decoding="async"></button><div><small>${i + 1}. ${typ}</small><h3>${h}</h3><p>${p}</p></div></div>`
-).join("");
+document.getElementById("bonus").innerHTML = BONUS.map(b => {
+  const cover = b.img
+    ? `<div class="cover"><img src="${P}${b.img}${EXT}" width="700" height="990" alt="Bonus ${b.n}: ${b.t}" loading="lazy" decoding="async"></div>`
+    : `<div class="cover ph" role="img" aria-label="Bonus ${b.n}: ${b.t}"><small>BONUS ${b.n}</small><svg viewBox="0 0 64 64" fill="none" stroke="#ffc94d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">${ICO[b.i]}</svg><b>${b.t}</b></div>`;
+  const prezzo = b.valore ? `<s style="color:#9aa5b3;font-size:.8rem;margin-right:6px">${b.valore}</s>` : "";
+  return `<div class="bcard">${cover}<div><small class="bn">BONUS ${b.n}</small><h3>${b.t}</h3><p>${b.d}</p><div class="incl"><em>INCLUSO NEL PACCHETTO COMPLETO</em><span class="free">${prezzo}<b>GRATIS</b><span>Nessun costo aggiuntivo</span></span></div></div></div>`;
+}).join("");
 
 document.querySelectorAll('a[href="#preco"]:not([data-checkout])').forEach(a => a.addEventListener("click", e => {
   e.preventDefault();
@@ -660,17 +743,39 @@ document.querySelectorAll('a[href="#preco"]:not([data-checkout])').forEach(a => 
   best.classList.remove("chama"); void best.offsetWidth; best.classList.add("chama");
 }));
 
-const dlg = document.getElementById("zoom"), big = dlg.querySelector("img");
+// Zoom com navegacao (setas, teclado e gesto de deslizar) entre as imagens do mesmo bloco.
+const dlg = document.getElementById("zoom"), big = dlg.querySelector("img"), cap = dlg.querySelector(".zc");
 const up = document.getElementById("upsell");
+let grupo = [], pos = 0;
+const mostra = () => {
+  const b = grupo[pos]; big.src = b.dataset.full; big.alt = b.querySelector("img").alt;
+  cap.textContent = grupo.length > 1 ? (pos + 1) + " / " + grupo.length : "";
+  dlg.querySelectorAll(".nv").forEach(n => n.hidden = grupo.length < 2);
+};
+const vai = d => { if (grupo.length < 2) return; pos = (pos + d + grupo.length) % grupo.length; mostra(); };
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-full]");
-  if (b) { big.src = b.dataset.full; big.alt = b.querySelector("img").alt; dlg.showModal(); return; }
-  if (e.target === dlg || e.target.closest("#zoom button")) { dlg.close(); return; }
+  if (b) {
+    const cont = b.closest(".rail, .grid4, .how, .cats") || b.parentElement;
+    grupo = [...cont.querySelectorAll("[data-full]")]; pos = Math.max(0, grupo.indexOf(b));
+    mostra(); dlg.showModal(); return;
+  }
+  const z = e.target.closest("#zoom [data-z]");
+  if (z) { const d = +z.dataset.z; d ? vai(d) : dlg.close(); return; }
+  if (e.target === dlg || e.target.classList.contains("zi")) { dlg.close(); return; }
   if (e.target === up) { up.close(); return; }
   // Clique no Basico abre o pop-up do Completo com desconto. Sem link ainda: abre o pop-up; com link: passa por ele.
   const base = e.target.closest("#btn-base");
   if (base) { e.preventDefault(); up.showModal(); }
 });
+dlg.addEventListener("keydown", e => { if (e.key === "ArrowRight") vai(1); if (e.key === "ArrowLeft") vai(-1); });
+let tx = null, ty = 0;
+dlg.addEventListener("touchstart", e => { if (e.touches.length === 1) { tx = e.touches[0].clientX; ty = e.touches[0].clientY; } else tx = null; }, {passive: true});
+dlg.addEventListener("touchend", e => {
+  if (tx === null || (window.visualViewport && visualViewport.scale > 1.05)) { tx = null; return; }
+  const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; tx = null;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) vai(dx < 0 ? 1 : -1);
+}, {passive: true});
 
 const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const carrossello = (id, dotsId) => {
@@ -679,7 +784,9 @@ const carrossello = (id, dotsId) => {
   let livre = 0, visivel = false;
   const marca = () => {
     if (!dots.length) return;
-    const i = Math.round(rail.scrollLeft / (rail.firstElementChild.offsetWidth + 14));
+    const max = rail.scrollWidth - rail.clientWidth;
+    let i = Math.round(rail.scrollLeft / (rail.firstElementChild.offsetWidth + 14));
+    if (rail.scrollLeft >= max - 5) i = dots.length - 1;
     dots.forEach((p, k) => p.classList.toggle("on", k === Math.min(i, dots.length - 1)));
   };
   rail.addEventListener("scroll", marca, {passive: true}); marca();
@@ -690,24 +797,28 @@ const carrossello = (id, dotsId) => {
     if (d < 0 && rail.scrollLeft <= 5) x = max;
     rail.scrollTo({left: x, behavior: calmo ? "auto" : "smooth"});
   };
-  const pausa = () => { livre = Date.now() + 6000; };
+  const pausa = () => { livre = Date.now() + 7000; };
   ["pointerdown", "touchstart", "touchmove", "wheel", "keydown"].forEach(ev => box.addEventListener(ev, pausa, {passive: true}));
   box.querySelector(".ant").addEventListener("click", () => anda(-1));
   box.querySelector(".prox").addEventListener("click", () => anda(1));
   new IntersectionObserver(es => { visivel = es[0].isIntersecting; }, {threshold: .35}).observe(rail);
   if (!calmo) setInterval(() => {
     if (visivel && !document.hidden && !dlg.open && !up.open && Date.now() > livre) anda(1);
-  }, 2800);
+  }, 3400);
 };
-carrossello("rail"); carrossello("rail2", "dots2"); carrossello("rail3");
+carrossello("rail", "dots1"); carrossello("rail2", "dots2");
+
+document.querySelectorAll("a[data-scroll]").forEach(a => a.addEventListener("click", e => {
+  const t = document.querySelector(a.getAttribute("href")); if (!t) return;
+  e.preventDefault(); t.scrollIntoView({behavior: calmo ? "auto" : "smooth", block: "start"});
+}));
+
 if (!calmo && "IntersectionObserver" in window) {
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
   }), {rootMargin: "0px 0px -6% 0px"});
-  document.querySelectorAll("section:not(#preco) h2, section:not(#preco) .lead, .card, .step, .box, .guar, .faq details, .answer, .fit>div").forEach(el => {
-    el.classList.add("rv");
-    if (el.matches("h2, .lead, .answer")) el.classList.add("lado");
-    io.observe(el);
+  document.querySelectorAll(".q4>div, .vs>div, .pass, .cat, .six>div, .box, .bcard, .guar, .acc>div").forEach(el => {
+    el.classList.add("rv"); io.observe(el);
   });
 }
 </script>
