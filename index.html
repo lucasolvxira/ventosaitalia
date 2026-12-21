@@ -6,7 +6,7 @@
 <!-- Rastreamento (Utmify/pixel): o Lucas cola aqui o script dele quando for publicar. Nao inventar ID. -->
 <title>Atlante Visivo della Coppettazione: 100 schede visive di consultazione</title>
 <meta name="description" content="100 schede visive di coppettazione organizzate per disturbi e regioni del corpo: posizione delle coppette, sequenza, tecnica, tempi e precauzioni. PDF A4 stampabile, download immediato.">
-<link rel="preload" as="image" href="./assets/mockup-principale.webp" fetchpriority="high">
+<link rel="preload" as="image" href="./assets/mockup-principale.webp?v=2" fetchpriority="high">
 <style>
 :root{--red:#b91c1c;--ink:#1f2a44;--petrol:#0b3b4f;--petrol-2:#0f5266;--teal:#0e7490;--sun:#ffc94d;--gold:#d9a628;--coral:#e0533d;--cta:#15803d;--cta-d:#106431;--soft:#eef6f8;--muted:#5b6779}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -35,7 +35,7 @@ h1{font-size:clamp(1.4rem,5.6vw,2.5rem);margin:10px auto 0;max-width:880px;text-
 h1 span{color:var(--teal)}
 .sub{max-width:720px;margin:10px auto 0;font-size:clamp(.96rem,2.4vw,1.12rem);font-weight:500;text-wrap:balance;color:#33405a}
 .sub2{max-width:620px;margin:6px auto 0;color:var(--muted);font-size:.92rem}
-.hero-img{width:min(560px,100%);height:auto;margin:10px auto 0;aspect-ratio:1/1}
+.hero-img{mix-blend-mode:multiply;width:min(560px,100%);height:auto;margin:10px auto 0;aspect-ratio:1/1}
 .ticks{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;margin-top:14px;font-size:.84rem;font-weight:600;color:var(--muted);list-style:none}
 .ticks li::before{content:"✓ ";color:var(--cta);font-weight:800}
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:720px;margin:4px auto 0}
@@ -139,13 +139,13 @@ h1 span{color:var(--teal)}
 .pre{text-align:center;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:clamp(1.3rem,4vw,1.7rem);color:var(--sun)}
 .bon{display:grid;gap:14px;margin-top:22px}
 .bcard{background:#fff;color:var(--ink);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;border:1px solid rgba(255,201,77,.6);box-shadow:0 14px 30px rgba(0,0,0,.25)}
-.cover{aspect-ratio:4/3;background:#eef6f8;position:relative;overflow:hidden}
-.cover img{width:100%;height:100%;object-fit:cover;object-position:center 62%}
+.cover{aspect-ratio:700/989;background:#0b3b4f;position:relative;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
 .cover.ph{background:radial-gradient(circle at 50% 35%,#15617a,var(--petrol) 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:20px;gap:12px}
 .cover.ph svg{width:70px;height:70px}
 .cover.ph b{font-size:1.02rem;line-height:1.2;max-width:240px;text-transform:uppercase;letter-spacing:.03em}
 .cover.ph small{font-size:.68rem;font-weight:800;letter-spacing:.14em;color:var(--sun)}
-.bcard>div{padding:14px 14px 16px;display:flex;flex-direction:column;flex:1}
+.bcard>div{padding:14px 14px 16px;display:flex;flex-direction:column;flex:1}.bcard>.cover{padding:0;display:block;flex:none}
 .bcard small.bn{font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--teal)}
 .bcard h3{font-size:1.02rem;margin:3px 0 6px}
 .bcard p{font-size:.9rem;color:var(--muted);margin-bottom:12px}
@@ -276,7 +276,7 @@ dialog::backdrop{background:rgba(5,18,25,.92)}
     <h1><span>100 schede visive</span> di coppettazione per <span>disturbi e regioni del corpo</span>: <span>dove, in che ordine e per quanto tempo.</span></h1>
     <p class="sub">Un atlante pratico e illustrato per consultare le informazioni relative a disturbi, condizioni e regioni del corpo, con posizione delle coppette, sequenza, tecnica, tempi e precauzioni.</p>
     <p class="sub2">Da consultare sul telefono, sul tablet o da stampare in A4 e tenere sempre accanto al lettino.</p>
-    <img class="hero-img" src="./assets/mockup-principale.webp" width="1400" height="1400" alt="L'Atlante Visivo della Coppettazione con schede di esempio e bonus" fetchpriority="high">
+    <img class="hero-img" src="./assets/mockup-principale.webp?v=2" width="1400" height="1400" alt="L'Atlante Visivo della Coppettazione con schede di esempio e bonus" fetchpriority="high">
     <div class="nums">
       <div><b>100</b><span>Schede visive</span></div>
       <div><b>6</b><span>Bonus professionali</span></div>
@@ -700,15 +700,15 @@ const ICO = {
 };
 const BONUS = [
   { n: "01", t: "Kit Accoglienza e Monitoraggio del Cliente", d: "Moduli stampabili per raccogliere le informazioni del cliente, organizzare le sedute e documentarne l'andamento, con un modello di consenso da adattare alla propria attività professionale.", img: "bonus-01", i: "kit", valore: "" },
-  { n: "02", t: "20 Carte Tascabili di Coppettazione", d: "20 carte visive compatte, pensate per essere stampate, plastificate e consultate rapidamente durante il lavoro quotidiano.", img: "", i: "carte", valore: "" },
-  { n: "03", t: "Guida Illustrata alle Tecniche di Coppettazione", d: "Una guida visiva per consultare le differenze tra le tecniche, i materiali utilizzati e le principali precauzioni.", img: "", i: "guida", valore: "" },
-  { n: "04", t: "Manuale di Sicurezza e Checklist della Seduta", d: "Un riferimento complementare per organizzare la preparazione, l'igiene, le verifiche e le precauzioni relative alla seduta.", img: "", i: "scudo", valore: "" },
+  { n: "02", t: "20 Carte Tascabili di Coppettazione", d: "20 carte visive compatte, pensate per essere stampate, plastificate e consultate rapidamente durante il lavoro quotidiano.", img: "bonus-02", i: "carte", valore: "" },
+  { n: "03", t: "Guida Illustrata alle Tecniche di Coppettazione", d: "Una guida visiva per consultare le differenze tra le tecniche, i materiali utilizzati e le principali precauzioni.", img: "bonus-03", i: "guida", valore: "" },
+  { n: "04", t: "Manuale di Sicurezza e Checklist della Seduta", d: "Un riferimento complementare per organizzare la preparazione, l'igiene, le verifiche e le precauzioni relative alla seduta.", img: "bonus-04", i: "scudo", valore: "" },
   { n: "05", t: "Kit Informativo da Consegnare al Cliente", d: "Materiali stampabili per spiegare al cliente cosa aspettarsi, come prepararsi e quali informazioni considerare dopo la seduta.", img: "bonus-05", i: "info", valore: "" },
-  { n: "06", t: "Kit Poster Anatomici A3", d: "Tre poster anatomici da stampare e tenere nello spazio di lavoro per una consultazione visiva delle principali regioni del corpo.", img: "", i: "poster", valore: "" }
+  { n: "06", t: "Kit Poster Anatomici A3", d: "Tre poster anatomici da stampare e tenere nello spazio di lavoro per una consultazione visiva delle principali regioni del corpo.", img: "bonus-06", i: "poster", valore: "" }
 ];
 document.getElementById("bonus").innerHTML = BONUS.map(b => {
   const cover = b.img
-    ? `<div class="cover"><img src="${P}${b.img}${EXT}" width="700" height="990" alt="Bonus ${b.n}: ${b.t}" loading="lazy" decoding="async"></div>`
+    ? `<div class="cover"><img src="${P}${b.img}${EXT}" width="700" height="989" alt="Bonus ${b.n}: ${b.t}" loading="lazy" decoding="async"></div>`
     : `<div class="cover ph" role="img" aria-label="Bonus ${b.n}: ${b.t}"><small>BONUS ${b.n}</small><svg viewBox="0 0 64 64" fill="none" stroke="#ffc94d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">${ICO[b.i]}</svg><b>${b.t}</b></div>`;
   const prezzo = b.valore ? `<s style="color:#9aa5b3;font-size:.8rem;margin-right:6px">${b.valore}</s>` : "";
   return `<div class="bcard">${cover}<div><small class="bn">BONUS ${b.n}</small><h3>${b.t}</h3><p>${b.d}</p><div class="incl"><em>INCLUSO NEL PACCHETTO COMPLETO</em><span class="free">${prezzo}<b>GRATIS</b><span>Nessun costo aggiuntivo</span></span></div></div></div>`;
